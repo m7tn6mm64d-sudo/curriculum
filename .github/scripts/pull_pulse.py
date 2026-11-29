@@ -19,7 +19,7 @@ window, and writes durable same-origin files the site page reads:
                       quiet-day note and the also-noted list, so the feed moves
                       every day the Pulse publishes. Job items (guid jobs-...)
                       written by pull_jobs.py are kept untouched.
-  pulse-status.json   {edition_date, quiet, items_today, checked_at, source} —
+  pulse-status.json   {edition_date, quiet, items_today, checked_at, source[, pending]} —
                       lets the page distinguish "ran today, quiet" from
                       "today's run hasn't landed". checked_at updates on every
                       successful poll even when no payload arrived.
@@ -356,6 +356,20 @@ editions = sorted([p for p in messages if p.get('kind') == 'pulse-edition-v1']
 
 old_status = load_json(STATUS_PATH, {})
 
+# Hand-off between the two places this script runs. The cloud run applies its relay-set.json
+# locally (PULSE_RELAY_FILE) and pushes; it is only certain to commit pulse-status.json and
+# feed.xml, so the full editions also ride in pulse-status.json under "pending". The Action,
+# which runs on that push, folds "pending" into pulse.json and removes it. Whoever can push
+# to this repo can edit pulse.json directly, so "pending" needs no signature.
+LOCAL_APPLY = bool(os.environ.get('PULSE_RELAY_FILE'))
+pending = old_status.pop('pending', None)
+if isinstance(pending, list) and not LOCAL_APPLY:
+    carried = [e for e in pending if isinstance(e, dict) and e.get('kind') == 'pulse-edition-v1'
+               and DATE_RE.match(str(e.get('edition_date', ''))) and isinstance(e.get('days'), list)]
+    editions = sorted(carried + editions, key=lambda e: str(e.get('edition_date', '')))
+    if not payloads and not editions:      # nothing usable in it: just drop the key
+        write_atomic(STATUS_PATH, json.dumps(old_status) + '\n')
+
 if not payloads and not editions:
     # Poll worked but no fresh relay message. Stamp the check at most once per
     # UTC day so the poller doesn't commit an identical heartbeat every run.
@@ -437,6 +451,9 @@ if newest[0] >= str(old_status.get('edition_date', '')):
 else:
     status = dict(old_status)
     status.update({'checked_at': NOW, 'source': 'relay-backfill'})
+
+if LOCAL_APPLY and editions:
+    status = dict(status, pending=[{k: v for k, v in e.items() if k != 'sig'} for e in editions][-2:])
 
 if not os.path.exists(FEED_PATH) or open(FEED_PATH).read() != feed:
     write_atomic(FEED_PATH, feed)
