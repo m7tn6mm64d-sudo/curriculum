@@ -35,6 +35,9 @@ Relay payloads (each posted as an ntfy message body):
                 "top3_month":"YYYY-MM","top3":<markdown>}
                (build-pulse.py --edition writes them; a full edition does not
                fit in one 4 KB ntfy message). An incomplete set is ignored.
+               A whole pulse-edition-v1 object is accepted too: the cloud run
+               applies its relay-set.json through PULSE_RELAY_FILE and commits
+               pulse.json, pulse-archive.json, feed.xml and pulse-status.json.
 
 Payload authentication: if the PULSE_RELAY_SECRET env var is set (repo Actions
 secret), payloads must carry sig = sha256(secret + ":" + canonical_json) where
@@ -118,6 +121,14 @@ def valid_part(payload):
         and sig_ok(payload)
 
 
+def valid_edition(payload):
+    """A whole full edition in one payload (the cloud run applies relay-set.json directly
+    through PULSE_RELAY_FILE, where the 4 KB ntfy limit does not apply)."""
+    return isinstance(payload, dict) and payload.get('kind') == 'pulse-edition-v1' \
+        and DATE_RE.match(str(payload.get('edition_date', ''))) \
+        and isinstance(payload.get('days'), list) and sig_ok(payload)
+
+
 def poll_messages():
     """Return every valid payload in the window (item relays and edition parts), oldest first.
 
@@ -130,7 +141,7 @@ def poll_messages():
     payloads) from that file instead of polling — lets the merge path be
     exercised without posting fabricated items to the live topic.
     """
-    ok = lambda p: valid(p) or valid_part(p)
+    ok = lambda p: valid(p) or valid_part(p) or valid_edition(p)
     stub = os.environ.get('PULSE_RELAY_FILE')
     if stub:
         loaded = json.load(open(stub))
@@ -339,7 +350,9 @@ def apply_editions(editions):
 NOW = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 messages = poll_messages()  # raises on transport failure -> Action turns red, files untouched
 payloads = [p for p in messages if p.get('kind') == 'pulse-relay-v1']
-editions = assemble_editions([p for p in messages if p.get('kind') == 'pulse-edition-part-v1'])
+editions = sorted([p for p in messages if p.get('kind') == 'pulse-edition-v1']
+                  + assemble_editions([p for p in messages if p.get('kind') == 'pulse-edition-part-v1']),
+                  key=lambda e: str(e.get('edition_date', '')))
 
 old_status = load_json(STATUS_PATH, {})
 
