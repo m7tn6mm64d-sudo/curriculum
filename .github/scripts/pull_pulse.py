@@ -13,12 +13,10 @@ window, and writes durable same-origin files the site page reads:
                       45 editions as markdown (newest first) plus this month's
                       top-three file. The site renders the full edition from it.
   pulse-archive.json  older editions and earlier months' top-three files.
-  feed.xml            RSS. One item per Pulse item (guid pulse-YYYY-MM-DD-idx,
-                      pubDate 13:15 GMT) and, from 2026-11-29, one "brief" item
-                      per edition (guid pulse-YYYY-MM-DD-90) carrying the
-                      quiet-day note and the also-noted list, so the feed moves
-                      every day the Pulse publishes. Job items (guid jobs-...)
-                      written by pull_jobs.py are kept untouched.
+  feed.xml            RSS, news only: one item per Pulse item (guid
+                      pulse-YYYY-MM-DD-idx, pubDate 13:15 GMT). Quiet days add
+                      nothing. Job items (guid jobs-...) written by
+                      pull_jobs.py are kept untouched.
   pulse-status.json   {edition_date, quiet, items_today, checked_at, source[, pending]} —
                       lets the page distinguish "ran today, quiet" from
                       "today's run hasn't landed". checked_at updates on every
@@ -60,8 +58,7 @@ PULSE_PATH = os.path.join(REPO_ROOT, 'pulse.json')
 ARCHIVE_PATH = os.path.join(REPO_ROOT, 'pulse-archive.json')
 MAX_ITEMS = 90
 KEEP_DAYS = 45            # editions kept in pulse.json; older ones move to pulse-archive.json
-BRIEF_IDX = 90            # guid index of the per-edition brief item
-BRIEF_FROM = '2026-11-29' # no brief items for earlier editions (would flood feed readers)
+BRIEF_IDX = 90            # guid index of the retired per-edition brief item (filtered out)
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 
 
@@ -206,68 +203,6 @@ def assemble_editions(parts):
     return out
 
 
-# ---------- markdown helpers (the edition files are a small fixed dialect) ----------
-def md_html(md):
-    """Edition markdown -> HTML for a feed description: headings, paragraphs, lists, links, bold."""
-    out, in_list = [], False
-    for ln in md.split('\n'):
-        s = ln.strip()
-        if not s or s.startswith('# ') or s == '---':
-            continue
-        t = _xesc(s)
-        t = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2">\1</a>', t)
-        t = re.sub(r'\*\*([^*]+)\*\*', r'<b>\1</b>', t)
-        is_li = t.startswith('- ')
-        if is_li and not in_list:
-            out.append('<ul>')
-        if not is_li and in_list:
-            out.append('</ul>')
-        in_list = is_li
-        if is_li:
-            out.append('<li>%s</li>' % t[2:])
-        elif t.startswith('#'):
-            out.append('<h4>%s</h4>' % t.lstrip('#').strip())
-        else:
-            out.append('<p>%s</p>' % t)
-    if in_list:
-        out.append('</ul>')
-    return ''.join(out)
-
-
-def brief_parts(md):
-    """(quiet, also_noted_count, markdown without the full items) for one edition."""
-    keep, skipping = [], False
-    for ln in md.split('\n'):
-        s = ln.strip()
-        if s.startswith('### '):
-            skipping = True          # a full item: already its own feed entry
-            continue
-        if skipping and (s == '---' or s.startswith('## ') or s.startswith('Unchanged:')):
-            skipping = False
-        if not skipping:
-            keep.append(ln)
-    rest = '\n'.join(keep)
-    quiet = bool(re.search(r'^##\s+Quiet day', md, re.M))
-    noted = len(re.findall(r'^- ', md.split('## Also noted', 1)[1], re.M)) if '## Also noted' in md else 0
-    return quiet, noted, rest
-
-
-def brief_xml(date, md):
-    """The per-edition brief item, or None when the edition has only full items."""
-    quiet, noted, rest = brief_parts(md)
-    if not quiet and not noted:
-        return None
-    day = datetime.datetime.strptime(date, '%Y-%m-%d').strftime('%b %-d')
-    if quiet:
-        title = 'Pulse · %s · quiet day' % day + (' · %d also noted' % noted if noted else '')
-    else:
-        title = 'Pulse · %s · also noted (%d)' % (day, noted)
-    desc = md_html(rest).replace(']]>', ']]&gt;')
-    return ('<item><title>%s</title><link>%s</link><guid isPermaLink="false">pulse-%s-%d</guid>'
-            '<pubDate>%s</pubDate><description><![CDATA[%s]]></description></item>'
-            % (_xesc(title), SITE, date, BRIEF_IDX, _rfc822(date), desc))
-
-
 def item_xml(date, idx, it):
     head = _txt(it.get('head'), 300) or 'Pulse item'
     link = _txt(it.get('link'), 1000)
@@ -401,13 +336,9 @@ for payload in payloads:  # oldest first, so a later relay for the same date win
     items = [(date, i, item_xml(date, i, it)) for i, it in enumerate(payload.get('items') or [])] \
         + [(d, i, b) for d, i, b in items if d != date or i == BRIEF_IDX]
 
-# per-edition brief items, regenerated from pulse.json so they always match the stored edition
-brief_days = {d['date']: d['md'] for d in pulse.get('days', []) if d['date'] >= BRIEF_FROM}
-items = [(d, i, b) for d, i, b in items if not (i == BRIEF_IDX and d in brief_days)]
-for date, md in brief_days.items():
-    b = brief_xml(date, md)
-    if b:
-        items.append((date, BRIEF_IDX, b))
+# the feed carries news only: full Pulse items and job changes. No per-edition or quiet-day
+# entries (tried 2026-11-29, removed the same day); drop any that are still in the file.
+items = [(d, i, b) for d, i, b in items if i != BRIEF_IDX]
 
 items.sort(key=lambda x: (x[0], -x[1]), reverse=True)  # date descending, index ascending within a day
 merged = [b for _, _, b in items[:MAX_ITEMS]]
@@ -428,7 +359,7 @@ feed = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="
         '<title>The Pulse and Job Watch</title>'
         '<link>' + SITE + '</link>'
         '<atom:link href="' + SITE + 'feed.xml" rel="self" type="application/rss+xml"/>'
-        '<description>The Pulse: 0–3 items a day a health-system clinical-AI leader would be embarrassed to miss, de-hyped by contract, plus one brief entry per edition (quiet-day note and also-noted list). Also carries the daily job watch (items titled New job / Job closed / Job reposted / Job update).</description>'
+        '<description>The Pulse: 0–3 items a day a health-system clinical-AI leader would be embarrassed to miss, de-hyped by contract; quiet days produce no items. Also carries the daily job watch (items titled New job / Job closed / Job reposted / Job update).</description>'
         '<language>en-us</language><ttl>180</ttl>' + ''.join(merged) + '</channel></rss>\n')
 
 # the status line tracks the newest edition; a backfill of an older day never moves it backward
