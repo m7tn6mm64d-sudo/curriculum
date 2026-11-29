@@ -1,8 +1,8 @@
 name: pulse-pull
 
 # Pulls the pulse (and, since 2026-10-21, the daily job watch) every morning (shortly after the
-# 6 AM Pacific cloud run) and publishes feed.xml + pulse-status.json into this
-# repo, so the curriculum page's news widget is fresh without any push access
+# cloud runs) and publishes pulse.json (full editions, since 2026-11-29), feed.xml,
+# pulse-status.json and jobs.json into this repo, so the site is fresh without any push access
 # from the cloud sandbox (whose egress to GitHub is blocked) or from the Mac.
 #
 # Cron times are UTC. 13:2x/13:5x cover PDT mornings; 14:2x/14:5x cover PST,
@@ -60,11 +60,11 @@ jobs:
           git config user.name "pulse-pull[bot]"
           git config user.email "actions@users.noreply.github.com"
           git pull --rebase --autostash origin main
-          if grep -lE '^(<<<<<<<|>>>>>>>) ' feed.xml pulse-status.json jobs.json; then
+          if grep -lE '^(<<<<<<<|>>>>>>>) ' feed.xml pulse-status.json jobs.json pulse.json pulse-archive.json; then
             echo "autostash left conflict markers; refusing to commit"
             exit 1
           fi
-          git add feed.xml pulse-status.json jobs.json
+          git add feed.xml pulse-status.json jobs.json pulse.json pulse-archive.json
           if git diff --cached --quiet; then
             echo "feed unchanged — nothing to commit"
           else

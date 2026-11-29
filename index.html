@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="alternate" type="application/rss+xml" title="The Pulse — Health-System AI Daily" href="https://m7tn6mm64d-sudo.github.io/curriculum/feed.xml">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#128214;</text></svg>">
+<link rel="alternate" type="application/rss+xml" title="The Pulse and Job Watch" href="https://m7tn6mm64d-sudo.github.io/curriculum/feed.xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#128225;</text></svg>">
 <title>The Pulse and Job Watch</title>
 <style>
 :root{--bg:#FBFAF7;--ink:#26221B;--mut:#6E675C;--line:#E4DFD5;--acc:#7A4A21;--acc2:#9C6B3C;--wash:#F3EFE7;--card:#fff;
@@ -80,6 +80,7 @@ th{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--mu
 .pulse-day summary{cursor:pointer;padding:10px 14px;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--mut)}
 .pulse-day[open] summary{border-bottom:1px solid var(--line)}
 .pulse-day>*:not(summary){margin-left:14px;margin-right:14px}
+.pulse-day>ul{margin-left:14px;padding-left:22px}.pulse-card li,.pulse-day li{font-size:15.5px}.pulse-card hr,.pulse-day hr{margin:16px 0}.pulse-card h3:first-of-type{margin-top:6px}.pulse-day h3{font-size:18px;border-top:0;padding-top:0;margin-top:14px}.pulse-stale{background:var(--wash);border:1px solid var(--acc2);border-radius:8px;padding:10px 14px;font-family:var(--sans);font-size:13.5px;margin:0 0 16px}
 .pulse-stamp{font-family:var(--mono);font-size:11px;color:var(--mut);margin-top:18px}
 .job-card h4{margin:4px 0 6px}.job-meta{font-family:var(--mono);font-size:11.5px;color:var(--mut);margin:0 0 8px}.job-closed{opacity:.62}.jobs-sub{font-size:13px;color:var(--mut);margin:-4px 0 12px}
 footer{border-top:1px solid var(--line);padding-top:20px;font-family:var(--sans);font-size:12.5px;color:var(--mut)}
@@ -97,16 +98,17 @@ footer{border-top:1px solid var(--line);padding-top:20px;font-family:var(--sans)
 @media (max-width:640px){body{font-size:16px}}
 </style>
 </head>
+<body>
 <div class="wrap">
 <header>
 <p class="eyebrow">Health-system AI · updated daily</p>
 <h1>The Pulse and the job watch</h1>
-<p class="lede">The daily health-AI briefing and the job watch. The curriculum that used to be on this page has moved to a private page.</p>
+<p class="lede">The daily health-AI briefing and the job watch, both published here every morning and in one RSS feed.</p>
 </header>
-<nav id="nav"><button data-s="pulse" class="on">Pulse — live</button><button data-s="jobs">Jobs — live</button></nav>
-<section id="pulse" class="on"><p class="pulse-intro">A daily cloud agent surveys regulation, deployments, the vendor map, frontier AI (gated for clinical relevance) and the journals, then distills the month's top three storylines. Quiet days are legitimate.</p><div class="pulse-card"><div class="pulse-tag">TODAY'S EDITION</div><p>The full edition, this month's top three storylines, the curriculum maintenance queue and the complete archive live on <a href="https://claude.ai/code/artifact/fda1c4f0-0e51-48cd-b2f3-1ea5c9e6fb12" target="_blank" rel="noopener">the Pulse page</a>, republished every morning. The newest items appear below as they land.</p></div><div id="pulse-live"><p class="pulse-stamp">Loading the latest items…</p></div></section>
+<nav id="nav"><button data-s="pulse" class="on">The Pulse</button><button data-s="jobs">Job watch</button></nav>
+<section id="pulse" class="on"><p class="pulse-intro">A daily cloud agent surveys regulation, deployments, the vendor map, frontier AI (gated for clinical relevance) and the journals: 0–3 items a day that a health-system clinical-AI leader would be embarrassed to miss, plus the month's top three storylines. Quiet days are legitimate.</p><div id="pulse-live"><p class="pulse-stamp">Loading the latest edition…</p></div></section>
 <section id="jobs"><p class="pulse-intro">A daily cloud run searches health-system, academic, payer, vendor and federal job boards for physician informatics, clinical-AI, ED leadership and academic EM roles in Orange County, Los Angeles and San Diego or fully remote in the US, plus academic and public-system emergency medicine faculty lines anywhere in California (salaried lines are flagged as FTE-negotiable). Anything new, closed or reposted lands here and in the RSS feed the same morning. Employer type is shown as public, nonprofit or for-profit.</p><div id="jobs-live"><p class="pulse-stamp">Loading the job list…</p></div></section>
-<footer>Feed and job list are written by scheduled cloud runs. RSS: <a href="./feed.xml">feed.xml</a>.</footer>
+<footer>The Pulse and the job list are written by scheduled cloud runs each morning. Both also go to one RSS feed: <a href="./feed.xml">feed.xml</a>.</footer>
 </div>
 <script>
 const nav=document.getElementById('nav');
@@ -115,129 +117,96 @@ nav.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.
 document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));
 document.getElementById(b.dataset.s).classList.add('on');window.scrollTo({top:0});});
 const MIRROR=false;
-// --- live pulse hydration (web page only): same-origin feed + status written by the pulse-pull Action, plus the relay topic read live ---
+// --- the Pulse: pulse.json (full editions) + pulse-status.json, written by the pulse-pull Action from the signed relay ---
 (function(){
   const anchor=document.getElementById('pulse-live');
   if(!anchor)return;
-  if(MIRROR){anchor.innerHTML='<p class="pulse-stamp">Live items load on the synced web page; this read-only copy cannot fetch them.</p>';return;}
-  const PULSE_PAGE='https://claude.ai/code/artifact/fda1c4f0-0e51-48cd-b2f3-1ea5c9e6fb12';
-  const safe=l=>/^https?:\/\//.test(String(l||''))?String(l):PULSE_PAGE;
-  let hydrating=false;
-  async function getFeed(){
-    // primary source: same-origin files the pulse-pull Action materializes from the signed relay
-    let so=null;
-    try{
-      const bust='?t='+Date.now();
-      const fr=await fetch('./feed.xml'+bust,{cache:'no-store'});
-      if(fr.ok){
-        const xml=await fr.text();
-        let st=null;
-        try{const sr=await fetch('./pulse-status.json'+bust,{cache:'no-store'});if(sr.ok)st=await sr.json();}catch(e){}
-        so={xml:xml,status:st};
+  if(MIRROR){anchor.innerHTML='<p class="pulse-stamp">The Pulse loads on the web page; this read-only copy cannot fetch it.</p>';return;}
+  const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  // edition markdown -> HTML. Text is escaped first; only http(s) links, bold, headings, rules and lists are produced.
+  function render(md){
+    const out=[];let inList=false;
+    String(md||'').split('\n').forEach(ln=>{
+      const s=ln.trim();
+      if(!s||s.indexOf('# ')===0)return;
+      let t,li=false;
+      if(s==='---'){t='<hr>';}
+      else{
+        t=esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+        if(/^#{2,3}\s+/.test(t))t='<h3>'+t.replace(/^#{2,3}\s+/,'')+'</h3>';
+        else if(t.indexOf('- ')===0){t='<li>'+t.slice(2)+'</li>';li=true;}
+        else t='<p>'+t+'</p>';
       }
-    }catch(e){}
-    // second source: the ntfy relay topic itself, read live from the browser —
-    // covers the gap between the cloud run posting and the Action committing.
-    // Unverified transport (no sig check possible client-side), so it only wins
-    // when STRICTLY fresher and its items are rendered as plain text, never markup.
-    let nt=null;
-    try{
-      const r=await fetch('https://ntfy.sh/pulse-feed-jkl-x8e2rv7q/json?poll=1&since=18h',{cache:'no-store'});
-      if(r.ok){
-        const lines=(await r.text()).trim().split('\n');
-        let best=null,bt=-1;
-        lines.forEach(ln=>{
-          if(!ln.trim())return;
-          let env=null,p=null;
-          try{env=JSON.parse(ln);p=JSON.parse(env.message||'');}catch(e){return;}
-          if(p&&p.kind==='pulse-relay-v1'&&/^\d{4}-\d{2}-\d{2}$/.test(String(p.edition_date||''))&&(env.time||0)>bt){best=p;bt=env.time;}
-        });
-        if(best)nt={payload:best};
-      }
-    }catch(e){}
-    const sd=(so&&so.status&&so.status.edition_date)||'';
-    const live=(nt&&nt.payload.edition_date>sd)?nt.payload:null;
-    if(!so&&!live)throw 0;
-    return {so:so,live:live};
+      if(li&&!inList)out.push('<ul>');
+      if(!li&&inList)out.push('</ul>');
+      inList=li;out.push(t);
+    });
+    if(inList)out.push('</ul>');
+    return out.join('');
   }
-  function relayCard(p,it){
-    // rendered from the raw relay: text nodes only, no markup from payload
-    const card=document.createElement('div');card.className='pulse-card pulse-latest';
-    const tag=document.createElement('div');tag.className='pulse-tag';tag.textContent='LIVE RELAY — '+p.edition_date;
-    const h=document.createElement('h3');const a=document.createElement('a');
-    a.href=safe(it.link);a.target='_blank';a.rel='noopener';a.textContent=String(it.head||'Pulse item');
-    h.appendChild(a);
-    const sum=document.createElement('p');sum.textContent=String(it.summary||'');
-    card.appendChild(tag);card.appendChild(h);card.appendChild(sum);
-    if(it.why){const w=document.createElement('p');const b=document.createElement('b');b.textContent='Why it matters: ';w.appendChild(b);w.appendChild(document.createTextNode(String(it.why)));card.appendChild(w);}
-    return card;
+  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=String(x);return e;};
+  const label=d=>{const m=String(d.md||'').match(/^###\s+(.*)$/m);const quiet=/^##\s+Quiet day/m.test(d.md||'');return d.date+(quiet?' · quiet day':(m?' · '+m[1].replace(/\*\*/g,'').slice(0,90):''));};
+  function dayBox(d){const det=el('details','pulse-day');det.appendChild(el('summary',null,label(d)));const body=document.createElement('div');body.innerHTML=render(d.md);while(body.firstChild)det.appendChild(body.firstChild);return det;}
+  const monthName=m=>{const p=m.split('-');return new Date(+p[0],+p[1]-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'});};
+  let busy=false,archive=null;
+  async function showArchive(box,btn){
+    btn.disabled=true;btn.textContent='Loading the archive…';
+    try{
+      if(!archive){const r=await fetch('./pulse-archive.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;archive=await r.json();}
+      box.innerHTML='';
+      const by={};(archive.days||[]).forEach(d=>{(by[d.date.slice(0,7)]=by[d.date.slice(0,7)]||[]).push(d);});
+      Object.keys(by).sort().reverse().forEach(m=>{
+        box.appendChild(el('h3',null,monthName(m)));
+        const t3=(archive.top3||{})[m];
+        if(t3){const det=el('details','pulse-day');det.appendChild(el('summary',null,'Top 3 of '+monthName(m)));const body=document.createElement('div');body.innerHTML=render(t3);while(body.firstChild)det.appendChild(body.firstChild);box.appendChild(det);}
+        by[m].forEach(d=>box.appendChild(dayBox(d)));
+      });
+    }catch(e){btn.disabled=false;btn.textContent='Archive unreachable — try again';}
   }
   async function hydrate(){
-    if(hydrating)return;hydrating=true;
+    if(busy)return;busy=true;
     try{
-      const got=await getFeed();
-      const items=[];
-      if(got.so){
-        const doc=new DOMParser().parseFromString(got.so.xml,'text/xml');
-        doc.querySelectorAll('item').forEach(it=>{
-          const m=((it.querySelector('guid')||{}).textContent||'').match(/pulse-(\d{4}-\d{2}-\d{2})-\d+/);
-          if(m)items.push({date:m[1],title:(it.querySelector('title')||{}).textContent||'',link:(it.querySelector('link')||{}).textContent||'',desc:(it.querySelector('description')||{}).textContent||''});
-        });
-        items.sort((a,b)=>a.date<b.date?1:(a.date>b.date?-1:0));
-      }
+      const bust='?t='+Date.now();
+      const r=await fetch('./pulse.json'+bust,{cache:'no-store'});if(!r.ok)throw 0;
+      const p=await r.json();const days=p.days||[];if(!days.length)throw 0;
+      let st=null;try{const sr=await fetch('./pulse-status.json'+bust,{cache:'no-store'});if(sr.ok)st=await sr.json();}catch(e){}
+      const open={};anchor.querySelectorAll('details[open]>summary').forEach(x=>open[x.textContent]=1);
+      const hadArchive=!!anchor.querySelector('.pulse-archive[data-loaded]');
       anchor.innerHTML='';
-      let shown='';
-      if(got.live&&(got.live.items||[]).length){
-        shown=got.live.edition_date;
-        got.live.items.slice(0,3).forEach(it=>anchor.appendChild(relayCard(got.live,it)));
-      }else if(items.length){
-        shown=items[0].date;
-        items.filter(f=>f.date===shown).slice(0,3).forEach(f=>{
-          const card=document.createElement('div');card.className='pulse-card pulse-latest';
-          card.innerHTML='<div class="pulse-tag">LATEST ITEMS — '+f.date+'</div><h3><a href="'+safe(f.link).replace(/"/g,'%22')+'" target="_blank" rel="noopener">'+f.title.replace(/</g,'&lt;')+'</a></h3>'+f.desc;
-          anchor.appendChild(card);
-        });
+      const now=new Date(),today=now.toLocaleDateString('en-CA');
+      const latest=days[0];
+      const age=Math.round((new Date(today+'T00:00:00')-new Date(latest.date+'T00:00:00'))/864e5);
+      if(age>=2||(age===1&&now.getHours()>=9)){
+        anchor.appendChild(el('div','pulse-stale','This edition is '+age+' day'+(age>1?'s':'')+' old — today’s cloud run has not landed here yet. To refresh, run the “the-pulse-cloud” scheduled task from the Claude app; this page picks it up within the hour.'));
       }
-      const recent=items.filter(f=>f.date!==shown).slice(0,8);
-      if(recent.length){
-        const h=document.createElement('h3');h.textContent='Recent items';anchor.appendChild(h);
-        const ul=document.createElement('ul');
-        recent.forEach(f=>{
-          const li=document.createElement('li');li.appendChild(document.createTextNode(f.date+' · '));
-          const a=document.createElement('a');a.href=safe(f.link);a.target='_blank';a.rel='noopener';a.textContent=f.title;
-          li.appendChild(a);ul.appendChild(li);
-        });
-        anchor.appendChild(ul);
+      const card=el('div','pulse-card');card.appendChild(el('div','pulse-tag','LATEST EDITION — '+latest.date));
+      const body=document.createElement('div');body.innerHTML=render(latest.md);while(body.firstChild)card.appendChild(body.firstChild);
+      anchor.appendChild(card);
+      const t3=(p.top3||{})[latest.date.slice(0,7)];
+      if(t3){const c3=el('div','pulse-card');c3.appendChild(el('div','pulse-tag','TOP 3 THIS MONTH — '+monthName(latest.date.slice(0,7)).toUpperCase()));const b3=document.createElement('div');b3.innerHTML=render(t3);while(b3.firstChild)c3.appendChild(b3.firstChild);anchor.appendChild(c3);}
+      if(days.length>1){
+        anchor.appendChild(el('h3',null,'Earlier editions'));
+        days.slice(1).forEach(d=>{const b=dayBox(d);if(open[b.firstChild.textContent])b.open=true;anchor.appendChild(b);});
       }
-      const d=new Date(),hh=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
-      const today=d.toLocaleDateString('en-CA');
-      const st=document.createElement('p');st.className='pulse-stamp';
-      let line;
-      const s=got.live?{edition_date:got.live.edition_date,quiet:!!got.live.quiet,items_today:(got.live.items||[]).length}:(got.so&&got.so.status);
-      const ca=(!got.live&&s&&s.checked_at)?Date.parse(s.checked_at):NaN;
-      const via=got.live?' · live relay':'';
-      if(!isNaN(ca)&&(Date.now()-ca)>30*3600*1000){
-        line='feed poller last ran '+s.checked_at.slice(0,16).replace('T',' ')+' UTC — the relay rail itself looks stale, not just quiet';
-      }else if(s&&s.edition_date){
-        if(s.edition_date===today){
-          line='pulse ran today ('+s.edition_date+'): '+(s.quiet?'quiet day — nothing above the bar':s.items_today+' item(s)')+via+' · checked '+hh;
-        }else{
-          line='latest pulse edition: '+s.edition_date+' — today’s run hasn’t landed on the feed yet'+via+' · checked '+hh;
-        }
-      }else{
-        line='feed checked '+hh;
-      }
-      st.textContent=line;
-      anchor.appendChild(st);
+      const abox=el('div','pulse-archive');const btn=el('button','reset','Show the full archive (older editions and earlier months’ top threes)');
+      btn.style.cssText='font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--mut);background:none;border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer;margin-top:14px';
+      btn.addEventListener('click',()=>{abox.dataset.loaded='1';showArchive(abox,btn);});
+      abox.appendChild(btn);anchor.appendChild(abox);
+      if(hadArchive){abox.dataset.loaded='1';showArchive(abox,btn);}
+      const hh=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
+      const ca=(st&&st.checked_at)?Date.parse(st.checked_at):NaN;let line;
+      if(!isNaN(ca)&&(Date.now()-ca)>30*3600*1000){line='feed poller last ran '+st.checked_at.slice(0,16).replace('T',' ')+' UTC — the relay looks stale, not just quiet';}
+      else if(latest.date===today){const n=(latest.md.match(/^### /gm)||[]).length;line='pulse ran today ('+latest.date+'): '+(n?n+' item'+(n>1?'s':''):'quiet day — nothing above the bar');}
+      else if(st&&st.edition_date===today){line='pulse ran today ('+today+') — the full edition text has not reached this page yet; latest shown is '+latest.date;}
+      else{line='latest pulse edition: '+latest.date+' — today’s run hasn’t landed yet';}
+      anchor.appendChild(el('p','pulse-stamp',line+' · checked '+hh));
     }catch(e){
-      // never leave a stale "checked HH:MM" implying this attempt worked
       const d=new Date(),hh=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
-      const msg='feed unreachable at '+hh+' — showing last loaded state';
+      const msg='Pulse unreachable at '+hh+' — showing last loaded state';
       const old=anchor.querySelector('.pulse-stamp');
-      if(old)old.textContent=msg;
-      else{const st=document.createElement('p');st.className='pulse-stamp';st.textContent=msg;anchor.appendChild(st);}
+      if(old)old.textContent=msg;else anchor.appendChild(el('p','pulse-stamp',msg));
     }
-    hydrating=false;
+    busy=false;
   }
   hydrate();
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')hydrate();});
@@ -306,4 +275,5 @@ const MIRROR=false;
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')hydrate();});
 })();
 </script>
+</body>
 </html>

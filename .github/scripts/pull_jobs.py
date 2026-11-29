@@ -5,7 +5,7 @@ Same rail as pull_pulse.py: the cloud job-watch run cannot push to GitHub, so
 it POSTs a signed JSON payload to an ntfy topic, and this script (run by the
 pulse-pull Action) polls the topic and writes durable same-origin files:
 
-  jobs.json   the running job list the curriculum page's Jobs tab reads, plus
+  jobs.json   the running job list the site's Jobs tab reads, plus
               last_run (the newest run's date, counts and quiet flag) and
               checked_at (stamped on every successful poll that changed
               something, at most once a UTC day when nothing arrived).
@@ -19,6 +19,7 @@ converts a body over 4KB):
    "new":[{"id","title","employer","location","employer_type","tier","comp",
            "url","posted","why","fit"}, ...],
    "updates":[{"id","status","note"}, ...],
+   "checked":["id", ...],   (optional: tracked jobs opened and found still open)
    "sig":"..."}
 
 Payload authentication matches pull_pulse.py: when PULSE_RELAY_SECRET is set,
@@ -263,14 +264,26 @@ for p in payloads:  # oldest first
         if not j or st not in STATUSES:
             continue
         note = _txt(u.get('note'), 300)
-        changed = st != j.get('status') or bool(note and note != j.get('note'))
-        if changed:
-            j['status_date'] = d
+        # a feed item only for a real event: the status moved, or a "changed" update carries a
+        # new note. A closed job re-reported closed with a reworded note is not news (it used
+        # to produce a second "Job closed" entry for the same posting).
+        moved = st != j.get('status')
+        renoted = bool(note and note != j.get('note'))
+        if moved or (st == 'changed' and renoted) or j.get('status_date') == d:
+            if moved or (st == 'changed' and renoted):
+                j['status_date'] = d
+            if st in ('closed', 'reposted', 'changed'):
+                emit(st, j)
         j['status'] = st
         j['note'] = note or j.get('note', '')
         j['last_seen'] = d
-        if st in ('closed', 'reposted', 'changed') and j.get('status_date') == d:
-            emit(st, j)
+    # "checked": ids the run opened and found still open and unchanged. Without this the
+    # last_seen date never advanced for unchanged jobs, so the run's oldest-last_seen
+    # rotation kept re-checking the same few postings.
+    for jid in (p.get('checked') or [])[:60]:
+        j = by_id.get(_txt(jid, 80))
+        if j and j.get('status') != 'closed' and d > str(j.get('last_seen', '')):
+            j['last_seen'] = d
     s = day_stats.setdefault(d, {'new': 0, 'updates': 0})
     s['new'] += len(p.get('new') or [])
     s['updates'] += len(p.get('updates') or [])
