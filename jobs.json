@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-11-29",
-  "quiet": true,
-  "new": 0,
+  "date": "2026-11-30",
+  "quiet": false,
+  "new": 2,
   "updates": 0,
-  "items": 0
+  "items": 2
  },
- "checked_at": "2026-11-30T04:32:23Z",
+ "checked_at": "2026-11-30T13:48:23Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -227,7 +227,7 @@
    "gap": "Requires hands-on production LLM building and owning shipped products. Your UCI platform should count, so be ready to show it. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Now on Counsel's own job board; updated about Oct 8, 2026.",
    "seeded": true
   },
@@ -391,7 +391,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -902,7 +902,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -936,7 +936,7 @@
    "gap": "wants longitudinal primary-care experience, physician-management experience and 10+ state licenses; ~30% async primary care; ends PSLF",
    "status": "open",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": ""
   },
   {
@@ -953,7 +953,7 @@
    "gap": "Asks for 5+ years post-residency and experience supervising virtual care at scale; for-profit; likely filled before July 2027.",
    "status": "open",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": ""
   },
   {
@@ -1073,7 +1073,7 @@
    "gap": "relocation; first review date (Oct 1) has passed",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027 (review date was Oct 1, 2026)."
   },
   {
@@ -1090,7 +1090,7 @@
    "gap": "prefers 3+ years experience or fellowship/advanced degree; relocation",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Mar 21, 2028."
   },
   {
@@ -1141,7 +1141,7 @@
    "gap": "Relocation; variable shifts incl. nights and weekends.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": ""
   },
   {
@@ -1431,7 +1431,7 @@
    "gap": "part-time clinical ad with no stated admin time; long-open posting may be filled at any time",
    "status": "open",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": ""
   },
   {
@@ -1500,7 +1500,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1568,7 +1568,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "note": ""
   },
   {
@@ -1723,6 +1723,40 @@
    "status": "open",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
+   "note": ""
+  },
+  {
+   "id": "l-a-care-health-plan-chief-information-officer",
+   "title": "Chief Information Officer",
+   "employer": "L.A. Care Health Plan",
+   "location": "Los Angeles, CA (onsite assumed; not stated)",
+   "employer_type": "public",
+   "tier": "watch",
+   "comp": "$356,505–$606,059",
+   "url": "https://jobs.lacare.org/job/Los-Angeles-Chief-Information-Officer-CA-90017/1452809500/",
+   "posted": "",
+   "fit": "Pitch lead: the CIO governs enterprise data and AI readiness and is asked to scale AI beyond pilots at a public health plan, and a physician gives clinical-safety signoff on AI used in utilization and care management. Live on L.A. Care's board as of 2026-11-30; keeps PSLF.",
+   "gap": "Requires 10+ years of tech leadership and 5+ years as a healthcare CIO; mostly infrastructure, so weak overlap",
+   "status": "open",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "note": ""
+  },
+  {
+   "id": "weekday-ai-for-an-unnamed-client-physician-md-do-medical-ai-expert-remote",
+   "title": "Physician (MD/DO), Medical AI Expert (Remote)",
+   "employer": "Weekday AI (for an unnamed client)",
+   "location": "Remote (US)",
+   "employer_type": "contract",
+   "tier": "side",
+   "comp": "$150/hr, independent contractor",
+   "url": "https://jobs.workable.com/jobs/01fcc51a-0610-4c4c-bfc5-ef6613080b5b",
+   "posted": "",
+   "fit": "Part-time remote AI-evaluation contract (20+ hrs/week for about 6 weeks) that lists emergency medicine among accepted specialties; starts immediately.",
+   "gap": "Short contract; 3+ years post-residency preferred; posting date not shown",
+   "status": "open",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "note": ""
   }
  ]
