@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-02",
-  "quiet": true,
-  "new": 0,
+  "date": "2026-12-03",
+  "quiet": false,
+  "new": 1,
   "updates": 0,
-  "items": 0
+  "items": 1
  },
- "checked_at": "2026-12-03T11:43:33Z",
+ "checked_at": "2026-12-03T13:47:05Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -227,7 +227,7 @@
    "gap": "Requires hands-on production LLM building and owning shipped products. Your UCI platform should count, so be ready to show it. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "note": "Now on Counsel's own job board; updated about Oct 8, 2026.",
    "seeded": true
   },
@@ -245,7 +245,7 @@
    "gap": "The work is mostly interoperability and data modeling, less evaluation. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "note": "Updated Jan 29, 2026. Apply live. Checked today.",
    "seeded": true
   },
@@ -902,7 +902,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -936,7 +936,7 @@
    "gap": "wants longitudinal primary-care experience, physician-management experience and 10+ state licenses; ~30% async primary care; ends PSLF",
    "status": "open",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "note": ""
   },
   {
@@ -953,7 +953,7 @@
    "gap": "Asks for 5+ years post-residency and experience supervising virtual care at scale; for-profit; likely filled before July 2027.",
    "status": "open",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "note": ""
   },
   {
@@ -1397,7 +1397,7 @@
    "gap": "pay not listed; short-term project",
    "status": "open",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1500,7 +1500,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1568,7 +1568,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "note": ""
   },
   {
@@ -1705,7 +1705,7 @@
    "gap": "Pay and posting date not listed; up to 30 hrs/week, 1-month initial term.",
    "status": "open",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-03",
    "note": ""
   },
   {
@@ -1757,6 +1757,23 @@
    "status": "open",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
+   "note": ""
+  },
+  {
+   "id": "turing-emergency-medicine-physician-md-do-ai-evaluation",
+   "title": "Emergency Medicine Physician (MD/DO), AI evaluation",
+   "employer": "Turing",
+   "location": "Remote (US)",
+   "employer_type": "contract",
+   "tier": "side",
+   "comp": "",
+   "url": "https://work.turing.com/r/0PlewzAPHD",
+   "posted": "",
+   "fit": "EM-specific remote contract reviewing and explaining model reasoning across trauma, resuscitation and toxicology; fits his LLM evaluation and rubric work as side income. Live with an open Apply button on 2026-12-03.",
+   "gap": "pay and posting date not shown; contract work, no PSLF credit",
+   "status": "open",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
    "note": ""
   }
  ]
