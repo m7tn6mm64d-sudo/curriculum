@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "quiet": false,
   "new": 1,
-  "updates": 0,
-  "items": 1
+  "updates": 1,
+  "items": 2
  },
- "checked_at": "2026-12-04T11:39:48Z",
+ "checked_at": "2026-12-04T13:46:48Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -227,7 +227,7 @@
    "gap": "Requires hands-on production LLM building and owning shipped products. Your UCI platform should count, so be ready to show it. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "note": "Now on Counsel's own job board; updated about Oct 8, 2026.",
    "seeded": true
   },
@@ -902,7 +902,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -936,7 +936,7 @@
    "gap": "wants longitudinal primary-care experience, physician-management experience and 10+ state licenses; ~30% async primary care; ends PSLF",
    "status": "open",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "note": ""
   },
   {
@@ -953,7 +953,7 @@
    "gap": "Asks for 5+ years post-residency and experience supervising virtual care at scale; for-profit; likely filled before July 2027.",
    "status": "open",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "note": ""
   },
   {
@@ -1022,7 +1022,7 @@
    "gap": "Bay Area relocation; hourly rate below SoCal academic pay; ad is clinical only.",
    "status": "open",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-15: 0.8 FTE req open, posted Oct 12, 2026."
   },
   {
@@ -1107,7 +1107,7 @@
    "gap": "likely expects prior ED leadership; probably an immediate fill",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-24: Open; posting runs Sep 23, 2026 to Sep 22, 2027. Chrome check 2026-11-15: Open on Stanford faculty site. Clin Asst Prof $328–364K, Assoc $375–393K, Prof $405–420K."
   },
   {
@@ -1312,7 +1312,7 @@
    "gap": "For-profit; pay not listed.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-15: Aggregator (Powderkeg) still shows Apply; not confirmed on employer site."
   },
   {
@@ -1397,7 +1397,7 @@
    "gap": "pay not listed; short-term project",
    "status": "open",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1412,10 +1412,11 @@
    "posted": "2026-10-26",
    "fit": "Remote clinician lead for an ambient AI scribe vendor (clinician enablement, Epic documentation workflows, product feedback), matching his ambient scribe configuration and Epic build work.",
    "gap": "open to PA/NP with pay below physician level; for-profit ends PSLF",
-   "status": "closed",
+   "status": "reposted",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-15",
-   "note": "Chrome check 2026-11-15: Ashby returns \"Job not found\"."
+   "last_seen": "2026-12-04",
+   "note": "Checked 2026-12-04: Abridge reposted Clinical Success Director (US remote) on 2026-12-02 at https://jobs.ashbyhq.com/Abridge/6c14cd34-be7b-4f3a-97ba-f58a8c5f41c3",
+   "status_date": "2026-12-04"
   },
   {
    "id": "keck-school-of-medicine-of-usc-dept-of-emergency-medicine-usc-arcadia-hospital-c",
@@ -1448,7 +1449,7 @@
    "gap": "wants prior team leadership in telehealth and virtual-care experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1483,7 +1484,7 @@
    "gap": "UML line expects scholarship; precision-EM research focus favored",
    "status": "open",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "note": ""
   },
   {
@@ -1500,7 +1501,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1653,7 +1654,7 @@
    "gap": "Outside the three counties; Assistant-rank base is below $350K before incentives",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "note": ""
   },
   {
@@ -1687,7 +1688,7 @@
    "gap": "Pure clinical, no informatics component; announcement closes 12/04/2026, far ahead of a July 2027 start — watch for a repost in spring 2027.",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-04",
    "note": "Chrome check 2026-11-24: Still open on USAJobs; closes Dec 4, 2026. Verified on USAJobs 2026-11-15: open 11/03/2026–12/04/2026, direct hire. Federal employer, PSLF yes.",
    "seeded": false
   },
@@ -1774,6 +1775,23 @@
    "status": "open",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "va-northern-california-health-care-system-physician-emergency-medicine-cbsw-1308",
+   "title": "Physician - Emergency Medicine (CBSW-13087805-27-TV)",
+   "employer": "VA Northern California Health Care System",
+   "location": "Stockton, CA (onsite)",
+   "employer_type": "public",
+   "tier": "stretch",
+   "comp": "$260,000-$325,000 (VM 15); EDRP loan repayment up to $200K",
+   "url": "https://www.usajobs.gov/job/888603000",
+   "posted": "2026-10-14",
+   "fit": "Salaried, full-time VA emergency medicine line that keeps PSLF and uses his VA experience; FTE negotiable in principle, but this means relocating from SoCal to Stockton.",
+   "gap": "Mostly urgent/acute outpatient care, Mon-Fri days, no stated academic or informatics time; closes Dec 14, 2026, immediate fill, not July 2027",
+   "status": "open",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
    "note": ""
   }
  ]
