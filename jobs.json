@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-05",
-  "quiet": true,
-  "new": 0,
-  "updates": 0,
-  "items": 0
+  "date": "2026-12-06",
+  "quiet": false,
+  "new": 2,
+  "updates": 1,
+  "items": 3
  },
- "checked_at": "2026-12-06T04:19:34Z",
+ "checked_at": "2026-12-06T13:47:00Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -171,7 +171,7 @@
    "gap": "For-profit. The posting leans toward functional or preventive medicine expertise.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-06",
    "note": "Reposted about Oct 17, 2026 after being taken down Oct 8. Over 100 people have clicked apply. Checked on LinkedIn today.",
    "seeded": true
   },
@@ -227,7 +227,7 @@
    "gap": "Requires hands-on production LLM building and owning shipped products. Your UCI platform should count, so be ready to show it. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "note": "Now on Counsel's own job board; updated about Oct 8, 2026.",
    "seeded": true
   },
@@ -245,7 +245,7 @@
    "gap": "The work is mostly interoperability and data modeling, less evaluation. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
    "note": "Updated Jan 29, 2026. Apply live. Checked today.",
    "seeded": true
   },
@@ -373,7 +373,7 @@
    "gap": "64 hours a month, clinical only.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-06",
    "note": "Live on UCI's job portal. Checked today.",
    "seeded": true
   },
@@ -391,7 +391,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-06",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -936,7 +936,7 @@
    "gap": "wants longitudinal primary-care experience, physician-management experience and 10+ state licenses; ~30% async primary care; ends PSLF",
    "status": "open",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "note": ""
   },
   {
@@ -953,7 +953,7 @@
    "gap": "Asks for 5+ years post-residency and experience supervising virtual care at scale; for-profit; likely filled before July 2027.",
    "status": "open",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "note": ""
   },
   {
@@ -1022,7 +1022,7 @@
    "gap": "Bay Area relocation; hourly rate below SoCal academic pay; ad is clinical only.",
    "status": "open",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "note": "Chrome check 2026-11-15: 0.8 FTE req open, posted Oct 12, 2026."
   },
   {
@@ -1432,7 +1432,7 @@
    "gap": "part-time clinical ad with no stated admin time; long-open posting may be filled at any time",
    "status": "open",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-06",
    "note": ""
   },
   {
@@ -1449,7 +1449,7 @@
    "gap": "wants prior team leadership in telehealth and virtual-care experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1501,7 +1501,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1569,7 +1569,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-06",
    "note": ""
   },
   {
@@ -1586,7 +1586,7 @@
    "gap": "Per diem, so no FTE to negotiate; immediate fill",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-06",
    "note": ""
   },
   {
@@ -1603,7 +1603,7 @@
    "gap": "FTE and pay not stated; looks shift-based with no admin time",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-06",
    "note": "Chrome check 2026-11-15: Open on UCI careers."
   },
   {
@@ -1686,11 +1686,12 @@
    "posted": "2026-11-03",
    "fit": "Federal civilian EM attending in SoCal; direct hire; PSLF-qualifying.",
    "gap": "Pure clinical, no informatics component; announcement closes 12/04/2026, far ahead of a July 2027 start — watch for a repost in spring 2027.",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-04",
-   "note": "Chrome check 2026-11-24: Still open on USAJobs; closes Dec 4, 2026. Verified on USAJobs 2026-11-15: open 11/03/2026–12/04/2026, direct hire. Federal employer, PSLF yes.",
-   "seeded": false
+   "last_seen": "2026-12-06",
+   "note": "checked 2026-12-06: USAJOBS says 'This job announcement has closed' (closed 12/04/2026)",
+   "seeded": false,
+   "status_date": "2026-12-06"
   },
   {
    "id": "turing-medicine-physician-ai-evaluation-part-time-contract",
@@ -1791,7 +1792,41 @@
    "gap": "Mostly urgent/acute outpatient care, Mon-Fri days, no stated academic or informatics time; closes Dec 14, 2026, immediate fill, not July 2027",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
+   "note": ""
+  },
+  {
+   "id": "uci-health-los-alamitos-clinical-associate-physician-emergency-department-noctur",
+   "title": "Clinical Associate Physician, Emergency Department Nocturnist",
+   "employer": "UCI Health – Los Alamitos",
+   "location": "Los Alamitos, CA (Orange County), onsite",
+   "employer_type": "public",
+   "tier": "pursue",
+   "comp": "$299,051–$393,042 base, plus possible year-end incentive",
+   "url": "https://jobs.uci.edu/careers-home/jobs/155604",
+   "posted": "2026-11-10",
+   "fit": "Salaried line, FTE negotiable: full-time UC staff ED physician (128 hrs/month) in his home system, which has a CMIO office and his CI fellowship. Public employer keeps PSLF.",
+   "gap": "Nights-only as posted; immediate fill likely, so a July 2027 start needs negotiating",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "note": ""
+  },
+  {
+   "id": "updoc-clinician-scientist-md",
+   "title": "Clinician Scientist (MD)",
+   "employer": "UpDoc",
+   "location": "Remote (US)",
+   "employer_type": "for-profit",
+   "tier": "stretch",
+   "comp": "$250,000–$350,000 base plus equity",
+   "url": "https://jobs.ashbyhq.com/updoc/baab154b-b800-4641-96d8-318023f21523",
+   "posted": "2026-09-09",
+   "fit": "Builds clinical evaluations (scenarios, datasets, rubrics, acceptance thresholds) and safety boundaries for a physician-supervised AI agent, plus EHR integration work: a direct match to his LLM validation and informatics work. UpDoc also lists a Clinical Product Lead (MD) at the same pay.",
+   "gap": "For-profit ends PSLF; early-stage chronic-disease focus; immediate fill",
+   "status": "open",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
    "note": ""
   }
  ]
