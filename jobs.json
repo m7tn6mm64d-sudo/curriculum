@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-06",
-  "quiet": false,
-  "new": 2,
-  "updates": 1,
-  "items": 3
+  "date": "2026-12-07",
+  "quiet": true,
+  "new": 0,
+  "updates": 0,
+  "items": 0
  },
- "checked_at": "2026-12-07T04:41:43Z",
+ "checked_at": "2026-12-07T13:47:00Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -263,7 +263,7 @@
    "gap": "Requires leading an independent research program. No ED clinical role is stated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "note": "Posted Feb 20, 2026. Apply live.",
    "seeded": true
   },
@@ -427,7 +427,7 @@
    "gap": "Pay isn't posted. Board certification required.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-07",
    "note": "Updated Oct 6, 2026. Apply live, reviewed on a rolling basis. Checked today.",
    "seeded": true
   },
@@ -1107,7 +1107,7 @@
    "gap": "likely expects prior ED leadership; probably an immediate fill",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "note": "Chrome check 2026-11-24: Open; posting runs Sep 23, 2026 to Sep 22, 2027. Chrome check 2026-11-15: Open on Stanford faculty site. Clin Asst Prof $328–364K, Assoc $375–393K, Prof $405–420K."
   },
   {
@@ -1124,7 +1124,7 @@
    "gap": "Research-focused (grant funding and publications expected); non-EM onsite role outside the three counties.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "note": "Chrome check 2026-11-24: Open. Nov 20 review passed; final date Aug 20, 2027. Chrome check 2026-11-15: Open. Next review date Nov 20, 2026; final date Aug 20, 2027. Research-focused (AI/LLMs in real-world care, value, diagnostic excellence). Needs CV, research and teaching statements, 3–5 references."
   },
   {
@@ -1176,7 +1176,7 @@
    "gap": "Research series expects funding and publications; relocation.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Jun 30, 2027. Chrome check 2026-11-15: Open. Next review date Dec 1, 2026; final date Jun 30, 2027."
   },
   {
@@ -1484,7 +1484,7 @@
    "gap": "UML line expects scholarship; precision-EM research focus favored",
    "status": "open",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "note": ""
   },
   {
@@ -1654,7 +1654,7 @@
    "gap": "Outside the three counties; Assistant-rank base is below $350K before incentives",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "note": ""
   },
   {
@@ -1671,7 +1671,7 @@
    "gap": "Requires 8+ years of physician leadership in clinical AI/informatics and 5 years as a CMIO-level executive; far above the bar for a 2027 graduate. Useful as a contact once filled.",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-07",
    "note": "Chrome check 2026-11-15: Open on UCSF careers site."
   },
   {
