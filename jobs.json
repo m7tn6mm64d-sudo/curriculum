@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-08",
-  "quiet": false,
+  "date": "2026-12-09",
+  "quiet": true,
   "new": 0,
-  "updates": 1,
-  "items": 1
+  "updates": 0,
+  "items": 0
  },
- "checked_at": "2026-12-09T00:07:20Z",
+ "checked_at": "2026-12-09T13:46:04Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -227,7 +227,7 @@
    "gap": "Requires hands-on production LLM building and owning shipped products. Your UCI platform should count, so be ready to show it. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "note": "Now on Counsel's own job board; updated about Oct 8, 2026.",
    "seeded": true
   },
@@ -245,7 +245,7 @@
    "gap": "The work is mostly interoperability and data modeling, less evaluation. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "note": "Updated Jan 29, 2026. Apply live. Checked today.",
    "seeded": true
   },
@@ -1107,7 +1107,7 @@
    "gap": "likely expects prior ED leadership; probably an immediate fill",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "note": "Chrome check 2026-11-24: Open; posting runs Sep 23, 2026 to Sep 22, 2027. Chrome check 2026-11-15: Open on Stanford faculty site. Clin Asst Prof $328–364K, Assoc $375–393K, Prof $405–420K."
   },
   {
@@ -1124,7 +1124,7 @@
    "gap": "Research-focused (grant funding and publications expected); non-EM onsite role outside the three counties.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "note": "Chrome check 2026-11-24: Open. Nov 20 review passed; final date Aug 20, 2027. Chrome check 2026-11-15: Open. Next review date Nov 20, 2026; final date Aug 20, 2027. Research-focused (AI/LLMs in real-world care, value, diagnostic excellence). Needs CV, research and teaching statements, 3–5 references."
   },
   {
@@ -1176,7 +1176,7 @@
    "gap": "Research series expects funding and publications; relocation.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Jun 30, 2027. Chrome check 2026-11-15: Open. Next review date Dec 1, 2026; final date Jun 30, 2027."
   },
   {
@@ -1485,7 +1485,7 @@
    "gap": "UML line expects scholarship; precision-EM research focus favored",
    "status": "open",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "note": ""
   },
   {
@@ -1655,7 +1655,7 @@
    "gap": "Outside the three counties; Assistant-rank base is below $350K before incentives",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "note": ""
   },
   {
