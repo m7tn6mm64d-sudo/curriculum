@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-10",
-  "quiet": true,
+  "date": "2026-12-11",
+  "quiet": false,
   "new": 0,
-  "updates": 0,
-  "items": 0
+  "updates": 1,
+  "items": 1
  },
- "checked_at": "2026-12-11T04:48:37Z",
+ "checked_at": "2026-12-11T13:45:38Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -391,7 +391,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -1022,7 +1022,7 @@
    "gap": "Bay Area relocation; hourly rate below SoCal academic pay; ad is clinical only.",
    "status": "open",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "note": "Chrome check 2026-11-15: 0.8 FTE req open, posted Oct 12, 2026."
   },
   {
@@ -1431,10 +1431,11 @@
    "posted": "2025-07-25",
    "fit": "Salaried part-time USC academic EM line in LA County with bedside teaching; salaried line, FTE negotiable, and Keck has a CMIO office to carve informatics or clinical-AI time from. Keeps PSLF; posted 2025 but still live with an apply button on 2026-10-29, no closing date.",
    "gap": "part-time clinical ad with no stated admin time; long-open posting may be filled at any time",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-08",
-   "note": ""
+   "last_seen": "2026-12-11",
+   "note": "Checked 2026-12-11: posting URL 404 on two fetches; not on USC emergency medicine board search (sibling NP/PA Arcadia ad still live).",
+   "status_date": "2026-12-11"
   },
   {
    "id": "wheel-medical-director-clinical-program-design",
@@ -1570,7 +1571,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "note": ""
   },
   {
@@ -1793,7 +1794,7 @@
    "gap": "Mostly urgent/acute outpatient care, Mon-Fri days, no stated academic or informatics time; closes Dec 14, 2026, immediate fill, not July 2027",
    "status": "open",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "note": ""
   },
   {
