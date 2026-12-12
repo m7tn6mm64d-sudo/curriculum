@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "quiet": false,
-  "new": 0,
-  "updates": 1,
+  "new": 1,
+  "updates": 0,
   "items": 1
  },
- "checked_at": "2026-12-12T04:34:33Z",
+ "checked_at": "2026-12-12T13:45:13Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -227,7 +227,7 @@
    "gap": "Requires hands-on production LLM building and owning shipped products. Your UCI platform should count, so be ready to show it. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": "Now on Counsel's own job board; updated about Oct 8, 2026.",
    "seeded": true
   },
@@ -245,7 +245,7 @@
    "gap": "The work is mostly interoperability and data modeling, less evaluation. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "note": "Updated Jan 29, 2026. Apply live. Checked today.",
    "seeded": true
   },
@@ -263,7 +263,7 @@
    "gap": "Requires leading an independent research program. No ED clinical role is stated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": "Posted Feb 20, 2026. Apply live.",
    "seeded": true
   },
@@ -373,7 +373,7 @@
    "gap": "64 hours a month, clinical only.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": "Live on UCI's job portal. Checked today.",
    "seeded": true
   },
@@ -427,7 +427,7 @@
    "gap": "Pay isn't posted. Board certification required.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "note": "Updated Oct 6, 2026. Apply live, reviewed on a rolling basis. Checked today.",
    "seeded": true
   },
@@ -902,7 +902,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -936,7 +936,7 @@
    "gap": "wants longitudinal primary-care experience, physician-management experience and 10+ state licenses; ~30% async primary care; ends PSLF",
    "status": "open",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": ""
   },
   {
@@ -953,7 +953,7 @@
    "gap": "Asks for 5+ years post-residency and experience supervising virtual care at scale; for-profit; likely filled before July 2027.",
    "status": "open",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": ""
   },
   {
@@ -1005,7 +1005,7 @@
    "gap": "for-profit (ends PSLF), 5-10 yrs experience, 25-50% clinical in a primary-care-heavy clinic",
    "status": "open",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "note": "Chrome check 2026-11-15: Open on the K Health Greenhouse board (remote)."
   },
   {
@@ -1451,7 +1451,7 @@
    "gap": "wants prior team leadership in telehealth and virtual-care experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1503,7 +1503,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1588,7 +1588,7 @@
    "gap": "Per diem, so no FTE to negotiate; immediate fill",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "note": ""
   },
   {
@@ -1605,7 +1605,7 @@
    "gap": "FTE and pay not stated; looks shift-based with no admin time",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "note": "Chrome check 2026-11-15: Open on UCI careers."
   },
   {
@@ -1743,7 +1743,7 @@
    "gap": "Requires 10+ years of tech leadership and 5+ years as a healthcare CIO; mostly infrastructure, so weak overlap",
    "status": "open",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "note": ""
   },
   {
@@ -1811,7 +1811,7 @@
    "gap": "Nights-only as posted; immediate fill likely, so a July 2027 start needs negotiating",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "note": ""
   },
   {
@@ -1828,7 +1828,24 @@
    "gap": "For-profit ends PSLF; early-stage chronic-disease focus; immediate fill",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
+   "note": ""
+  },
+  {
+   "id": "updoc-clinical-product-lead-md",
+   "title": "Clinical Product Lead (MD)",
+   "employer": "UpDoc",
+   "location": "Remote (US)",
+   "employer_type": "for-profit",
+   "tier": "stretch",
+   "comp": "$250,000-$350,000 base plus equity",
+   "url": "https://jobs.ashbyhq.com/updoc/0e63cfa3-ea42-4953-a2ed-1e18224b221e",
+   "posted": "2026-09-09",
+   "fit": "Physician product role at an early-stage AI-agent company: owns safety boundaries and escalation criteria and reviews agent conversations for failure modes, which matches his LLM evaluation and multi-agent platform work. Remote, and pay is near physician level.",
+   "gap": "For-profit ends PSLF; prefers chronic-disease or primary-care background; likely an immediate fill, not July 2027.",
+   "status": "open",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
    "note": ""
   }
  ]
