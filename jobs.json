@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "quiet": false,
-  "new": 1,
+  "new": 2,
   "updates": 0,
-  "items": 1
+  "items": 2
  },
- "checked_at": "2026-12-13T03:21:26Z",
+ "checked_at": "2026-12-13T13:45:33Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -171,7 +171,7 @@
    "gap": "For-profit. The posting leans toward functional or preventive medicine expertise.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-13",
    "note": "Reposted about Oct 17, 2026 after being taken down Oct 8. Over 100 people have clicked apply. Checked on LinkedIn today.",
    "seeded": true
   },
@@ -263,7 +263,7 @@
    "gap": "Requires leading an independent research program. No ED clinical role is stated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "note": "Posted Feb 20, 2026. Apply live.",
    "seeded": true
   },
@@ -1090,7 +1090,7 @@
    "gap": "prefers 3+ years experience or fellowship/advanced degree; relocation",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Mar 21, 2028."
   },
   {
@@ -1107,7 +1107,7 @@
    "gap": "likely expects prior ED leadership; probably an immediate fill",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "note": "Chrome check 2026-11-24: Open; posting runs Sep 23, 2026 to Sep 22, 2027. Chrome check 2026-11-15: Open on Stanford faculty site. Clin Asst Prof $328–364K, Assoc $375–393K, Prof $405–420K."
   },
   {
@@ -1486,7 +1486,7 @@
    "gap": "UML line expects scholarship; precision-EM research focus favored",
    "status": "open",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "note": ""
   },
   {
@@ -1503,7 +1503,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1656,7 +1656,7 @@
    "gap": "Outside the three counties; Assistant-rank base is below $350K before incentives",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "note": ""
   },
   {
@@ -1743,7 +1743,7 @@
    "gap": "Requires 10+ years of tech leadership and 5+ years as a healthcare CIO; mostly infrastructure, so weak overlap",
    "status": "open",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "note": ""
   },
   {
@@ -1846,6 +1846,40 @@
    "status": "open",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
+   "note": ""
+  },
+  {
+   "id": "avo-avomd-medical-director-ai-safety",
+   "title": "Medical Director, AI Safety",
+   "employer": "Avo (AvoMD)",
+   "location": "Remote, US (optional NYC office)",
+   "employer_type": "for-profit",
+   "tier": "stretch",
+   "comp": "$175K–$200K base + bonus + equity",
+   "url": "https://job-boards.greenhouse.io/avomdincdbaavo/jobs/4449751009",
+   "posted": "2026-10-13 (updated 2026-11-25)",
+   "fit": "Owns clinical AI safety testing, grading rubrics, release sign-off and error investigations, which matches his LLM evaluation and validation work; the clinical informatics board is a listed plus. Separate listing from the closed Avo AI Safety & Clinical Solutions role.",
+   "gap": "for-profit (ends PSLF); base pay well below physician level; asks for 3–7 years of clinical practice; likely an immediate fill.",
+   "status": "open",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "note": ""
+  },
+  {
+   "id": "opentrain-ai-for-an-unnamed-client-medical-doctor-expert-llm-evaluator-usa",
+   "title": "Medical Doctor Expert LLM Evaluator (USA)",
+   "employer": "OpenTrain AI (for an unnamed client)",
+   "location": "Remote, US",
+   "employer_type": "contract",
+   "tier": "side",
+   "comp": "",
+   "url": "https://www.opentrain.ai/jobs/medical-doctor-llm-output-evaluator--cmxdpnjvr002n08jqi8sqib7f/",
+   "posted": "2026-12-07",
+   "fit": "Part-time, 10-week evaluation of LLM output for any MD; fits as side work. Link not opened (host blocked); seen in a search result.",
+   "gap": "pay not stated",
+   "status": "open",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
    "note": ""
   }
  ]
