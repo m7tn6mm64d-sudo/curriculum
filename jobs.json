@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "quiet": false,
-  "new": 2,
+  "new": 1,
   "updates": 0,
-  "items": 2
+  "items": 1
  },
- "checked_at": "2026-12-14T02:41:00Z",
+ "checked_at": "2026-12-14T13:45:44Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -391,7 +391,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -1073,7 +1073,7 @@
    "gap": "relocation; first review date (Oct 1) has passed",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027 (review date was Oct 1, 2026)."
   },
   {
@@ -1124,7 +1124,7 @@
    "gap": "Research-focused (grant funding and publications expected); non-EM onsite role outside the three counties.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "note": "Chrome check 2026-11-24: Open. Nov 20 review passed; final date Aug 20, 2027. Chrome check 2026-11-15: Open. Next review date Nov 20, 2026; final date Aug 20, 2027. Research-focused (AI/LLMs in real-world care, value, diagnostic excellence). Needs CV, research and teaching statements, 3–5 references."
   },
   {
@@ -1141,7 +1141,7 @@
    "gap": "Relocation; variable shifts incl. nights and weekends.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "note": ""
   },
   {
@@ -1158,7 +1158,7 @@
    "gap": "Relocation to Fresno; employer is the faculty medical group, so PSLF status unconfirmed.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "note": "Chrome check 2026-11-24: Open. Next review Nov 30, 2026; final Dec 30, 2026. Chrome check 2026-11-15: Open. Review date Nov 15, 2026; final date Dec 30, 2026.",
    "status_date": "2026-11-06"
   },
@@ -1176,7 +1176,7 @@
    "gap": "Research series expects funding and publications; relocation.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Jun 30, 2027. Chrome check 2026-11-15: Open. Next review date Dec 1, 2026; final date Jun 30, 2027."
   },
   {
@@ -1880,6 +1880,23 @@
    "status": "open",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
+   "note": ""
+  },
+  {
+   "id": "micro1-doctor-md-ai-trainer",
+   "title": "Doctor (MD) - AI trainer",
+   "employer": "micro1",
+   "location": "Remote (US)",
+   "employer_type": "contract",
+   "tier": "side",
+   "comp": "$50-90/hr (per search listing)",
+   "url": "https://jobs.micro1.ai/post/b2313afb-eaf8-4592-86a0-f55ceb112438",
+   "posted": "",
+   "fit": "Part-time remote contract writing clinical evaluation questions and rubrics for AI models, which matches his gold-set and rubric design work; posting page opened but showed no date or details.",
+   "gap": "pay well below other physician eval contracts",
+   "status": "open",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
    "note": ""
   }
  ]
