@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "quiet": false,
-  "new": 1,
-  "updates": 0,
+  "new": 0,
+  "updates": 1,
   "items": 1
  },
- "checked_at": "2026-12-15T08:58:04Z",
+ "checked_at": "2026-12-15T13:45:01Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -227,7 +227,7 @@
    "gap": "Requires hands-on production LLM building and owning shipped products. Your UCI platform should count, so be ready to show it. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "note": "Now on Counsel's own job board; updated about Oct 8, 2026.",
    "seeded": true
   },
@@ -245,7 +245,7 @@
    "gap": "The work is mostly interoperability and data modeling, less evaluation. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "note": "Updated Jan 29, 2026. Apply live. Checked today.",
    "seeded": true
   },
@@ -1022,7 +1022,7 @@
    "gap": "Bay Area relocation; hourly rate below SoCal academic pay; ad is clinical only.",
    "status": "open",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "note": "Chrome check 2026-11-15: 0.8 FTE req open, posted Oct 12, 2026."
   },
   {
@@ -1571,7 +1571,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "note": ""
   },
   {
@@ -1792,10 +1792,11 @@
    "posted": "2026-10-14",
    "fit": "Salaried, full-time VA emergency medicine line that keeps PSLF and uses his VA experience; FTE negotiable in principle, but this means relocating from SoCal to Stockton.",
    "gap": "Mostly urgent/acute outpatient care, Mon-Fri days, no stated academic or informatics time; closes Dec 14, 2026, immediate fill, not July 2027",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11",
-   "note": ""
+   "last_seen": "2026-12-15",
+   "note": "USAJOBS says announcement closed 12/14/2026 (checked 2026-12-15).",
+   "status_date": "2026-12-15"
   },
   {
    "id": "uci-health-los-alamitos-clinical-associate-physician-emergency-department-noctur",
