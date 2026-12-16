@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "quiet": false,
-  "new": 0,
-  "updates": 1,
+  "new": 1,
+  "updates": 0,
   "items": 1
  },
- "checked_at": "2026-12-16T05:16:26Z",
+ "checked_at": "2026-12-16T13:45:15Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -936,7 +936,7 @@
    "gap": "wants longitudinal primary-care experience, physician-management experience and 10+ state licenses; ~30% async primary care; ends PSLF",
    "status": "open",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "note": ""
   },
   {
@@ -953,7 +953,7 @@
    "gap": "Asks for 5+ years post-residency and experience supervising virtual care at scale; for-profit; likely filled before July 2027.",
    "status": "open",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "note": ""
   },
   {
@@ -1451,7 +1451,7 @@
    "gap": "wants prior team leadership in telehealth and virtual-care experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1829,7 +1829,7 @@
    "gap": "For-profit ends PSLF; early-stage chronic-disease focus; immediate fill",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "note": ""
   },
   {
@@ -1846,7 +1846,7 @@
    "gap": "For-profit ends PSLF; prefers chronic-disease or primary-care background; likely an immediate fill, not July 2027.",
    "status": "open",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "note": ""
   },
   {
@@ -1898,6 +1898,23 @@
    "status": "open",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
+   "note": ""
+  },
+  {
+   "id": "loma-linda-university-faculty-medical-group-emergency-medicine-physician-full-ti",
+   "title": "Emergency Medicine Physician (full-time academic faculty)",
+   "employer": "Loma Linda University Faculty Medical Group",
+   "location": "Loma Linda, CA (San Bernardino County)",
+   "employer_type": "nonprofit",
+   "tier": "stretch",
+   "comp": "$260,000-$305,000 base by experience and faculty rank",
+   "url": "https://www.marithealth.com/jobs/86e493e8-b82d-48b3-99c5-2908c4def51c",
+   "posted": "",
+   "fit": "Salaried full-time academic EM line at a private nonprofit academic center, so PSLF is kept and the FTE is negotiable: pitch informatics, clinical AI or ED operations time at the offer stage. Means relocating or a long commute to the Inland Empire. Link not opened (bot wall); found via a job-board search result showing it as recently posted.",
+   "gap": "No informatics time in the ad; California residency required at start.",
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
    "note": ""
   }
  ]
