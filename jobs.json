@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "quiet": false,
   "new": 1,
   "updates": 0,
   "items": 1
  },
- "checked_at": "2026-12-17T03:34:06Z",
+ "checked_at": "2026-12-17T13:45:56Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-17",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-17",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -373,7 +373,7 @@
    "gap": "64 hours a month, clinical only.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "note": "Live on UCI's job portal. Checked today.",
    "seeded": true
   },
@@ -902,7 +902,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -1503,7 +1503,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-17",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1588,7 +1588,7 @@
    "gap": "Per diem, so no FTE to negotiate; immediate fill",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "note": ""
   },
   {
@@ -1605,7 +1605,7 @@
    "gap": "FTE and pay not stated; looks shift-based with no admin time",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "note": "Chrome check 2026-11-15: Open on UCI careers."
   },
   {
@@ -1812,7 +1812,7 @@
    "gap": "Nights-only as posted; immediate fill likely, so a July 2027 start needs negotiating",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "note": ""
   },
   {
@@ -1915,6 +1915,23 @@
    "status": "open",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
+   "note": ""
+  },
+  {
+   "id": "prolific-physicians-ai-training-improving-ai-trust-and-safety-remote-us",
+   "title": "Physicians - AI Training - Improving AI Trust and Safety (Remote, US)",
+   "employer": "Prolific",
+   "location": "Remote (US)",
+   "employer_type": "contract",
+   "tier": "side",
+   "comp": "$130/hr paid screening; project tasks from $216/hr",
+   "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5040417101",
+   "posted": "",
+   "fit": "Freelance, task-based physician review of medical AI outputs for accuracy and safety, open to any specialty with a US license and no minimum hours. Fits your LLM evaluation and hallucination-auditing work as side income.",
+   "gap": "No posted date; NPI and credential check required; for-profit contract (no PSLF effect as side work).",
+   "status": "open",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "note": ""
   }
  ]
