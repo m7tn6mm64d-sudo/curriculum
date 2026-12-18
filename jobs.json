@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-17",
-  "quiet": false,
-  "new": 1,
+  "date": "2026-12-18",
+  "quiet": true,
+  "new": 0,
   "updates": 0,
-  "items": 1
+  "items": 0
  },
- "checked_at": "2026-12-18T02:47:25Z",
+ "checked_at": "2026-12-18T13:45:41Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -263,7 +263,7 @@
    "gap": "Requires leading an independent research program. No ED clinical role is stated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "note": "Posted Feb 20, 2026. Apply live.",
    "seeded": true
   },
@@ -1090,7 +1090,7 @@
    "gap": "prefers 3+ years experience or fellowship/advanced degree; relocation",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Mar 21, 2028."
   },
   {
@@ -1107,7 +1107,7 @@
    "gap": "likely expects prior ED leadership; probably an immediate fill",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "note": "Chrome check 2026-11-24: Open; posting runs Sep 23, 2026 to Sep 22, 2027. Chrome check 2026-11-15: Open on Stanford faculty site. Clin Asst Prof $328–364K, Assoc $375–393K, Prof $405–420K."
   },
   {
@@ -1486,7 +1486,7 @@
    "gap": "UML line expects scholarship; precision-EM research focus favored",
    "status": "open",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "note": ""
   },
   {
@@ -1571,7 +1571,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "note": ""
   },
   {
@@ -1656,7 +1656,7 @@
    "gap": "Outside the three counties; Assistant-rank base is below $350K before incentives",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "note": ""
   },
   {
@@ -1863,7 +1863,7 @@
    "gap": "for-profit (ends PSLF); base pay well below physician level; asks for 3–7 years of clinical practice; likely an immediate fill.",
    "status": "open",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-18",
    "note": ""
   },
   {
