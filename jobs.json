@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-18",
-  "quiet": true,
-  "new": 0,
+  "date": "2026-12-19",
+  "quiet": false,
+  "new": 2,
   "updates": 0,
-  "items": 0
+  "items": 2
  },
- "checked_at": "2026-12-19T02:44:16Z",
+ "checked_at": "2026-12-19T13:45:58Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -391,7 +391,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-19",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -1073,7 +1073,7 @@
    "gap": "relocation; first review date (Oct 1) has passed",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-19",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027 (review date was Oct 1, 2026)."
   },
   {
@@ -1124,7 +1124,7 @@
    "gap": "Research-focused (grant funding and publications expected); non-EM onsite role outside the three counties.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-19",
    "note": "Chrome check 2026-11-24: Open. Nov 20 review passed; final date Aug 20, 2027. Chrome check 2026-11-15: Open. Next review date Nov 20, 2026; final date Aug 20, 2027. Research-focused (AI/LLMs in real-world care, value, diagnostic excellence). Needs CV, research and teaching statements, 3–5 references."
   },
   {
@@ -1141,7 +1141,7 @@
    "gap": "Relocation; variable shifts incl. nights and weekends.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-19",
    "note": ""
   },
   {
@@ -1158,7 +1158,7 @@
    "gap": "Relocation to Fresno; employer is the faculty medical group, so PSLF status unconfirmed.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-19",
    "note": "Chrome check 2026-11-24: Open. Next review Nov 30, 2026; final Dec 30, 2026. Chrome check 2026-11-15: Open. Review date Nov 15, 2026; final date Dec 30, 2026.",
    "status_date": "2026-11-06"
   },
@@ -1176,7 +1176,7 @@
    "gap": "Research series expects funding and publications; relocation.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-19",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Jun 30, 2027. Chrome check 2026-11-15: Open. Next review date Dec 1, 2026; final date Jun 30, 2027."
   },
   {
@@ -1932,6 +1932,40 @@
    "status": "open",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
+   "note": ""
+  },
+  {
+   "id": "alterra-labs-attending-physician-expert-collaborator",
+   "title": "Attending Physician Expert Collaborator",
+   "employer": "Alterra Labs",
+   "location": "Remote (US); company based in New York",
+   "employer_type": "contract",
+   "tier": "side",
+   "comp": "$4K bi-weekly (part-time, per Ashby listing)",
+   "url": "https://jobs.ashbyhq.com/Alterra-Labs/22b3e614-dd77-488e-b1df-b5c7f0f7864d",
+   "posted": "2026-11-10",
+   "fit": "Part-time remote work authoring clinical tasks and rubrics and grading how AI models handle realistic EHR workflows, which matches his gold-set and rubric evaluation work. Alterra is a healthcare AI safety and evaluation company; live on its Ashby board 2026-12-19.",
+   "gap": "Commitment level and any exclusivity terms not stated in the listing.",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "note": ""
+  },
+  {
+   "id": "comagine-health-director-of-data-ai",
+   "title": "Director of Data & AI",
+   "employer": "Comagine Health",
+   "location": "Remote (US)",
+   "employer_type": "nonprofit",
+   "tier": "watch",
+   "comp": "$125K–$182K (varies by listing)",
+   "url": "https://www.builtinboston.com/job/director-data-ai/12449522",
+   "posted": "",
+   "fit": "Pitch lead: a nonprofit health quality organization's AI director sets responsible-AI standards, and a physician can sign off on clinical safety and validity for AI used in quality work. Link not opened; aggregator copies show a remote US posting, one dated 2026-11-25.",
+   "gap": "Requires 7+ years leading data engineering or analytics; mostly a data-platform role; pay about $170K+ below his $350K target.",
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
    "note": ""
   }
  ]
