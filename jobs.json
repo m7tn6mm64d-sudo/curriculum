@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "quiet": false,
-  "new": 0,
-  "updates": 1,
+  "new": 1,
+  "updates": 0,
   "items": 1
  },
- "checked_at": "2026-12-21T02:43:43Z",
+ "checked_at": "2026-12-21T13:45:31Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -1159,7 +1159,7 @@
    "gap": "Relocation to Fresno; employer is the faculty medical group, so PSLF status unconfirmed.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "note": "Chrome check 2026-11-24: Open. Next review Nov 30, 2026; final Dec 30, 2026. Chrome check 2026-11-15: Open. Review date Nov 15, 2026; final date Dec 30, 2026.",
    "status_date": "2026-11-06"
   },
@@ -1452,7 +1452,7 @@
    "gap": "wants prior team leadership in telehealth and virtual-care experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1830,7 +1830,7 @@
    "gap": "For-profit ends PSLF; early-stage chronic-disease focus; immediate fill",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "note": ""
   },
   {
@@ -1847,7 +1847,7 @@
    "gap": "For-profit ends PSLF; prefers chronic-disease or primary-care background; likely an immediate fill, not July 2027.",
    "status": "open",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "note": ""
   },
   {
@@ -1967,6 +1967,23 @@
    "status": "open",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
+   "note": ""
+  },
+  {
+   "id": "ucsf-fresno-central-california-faculty-medical-group-inspire-health-ucsf-fresno-",
+   "title": "UCSF Fresno & Inspire Health – Emergency Medicine Faculty (JPF06353)",
+   "employer": "UCSF Fresno / Central California Faculty Medical Group (Inspire Health)",
+   "location": "Fresno, Community Regional Medical Center (relocation)",
+   "employer_type": "unknown",
+   "tier": "stretch",
+   "comp": "$225,000–$310,000 (Inspire Health estimate)",
+   "url": "https://aprecruit.ucsf.edu/JPF06353",
+   "posted": "2026-12-18",
+   "fit": "Salaried line, FTE negotiable: full-time core EM faculty (Instructor to Full, HS Clinical or Clinical X) at a 120K-visit Level 1 ED with an EM residency. This is the new recruitment that follows JPF05605, which ends Dec 30; it stays open to Jun 18, 2028, so it fits a July 2027 start. The role means relocating to Fresno.",
+   "gap": "Relocation to Fresno; pay comes through the faculty medical group, so PSLF status is unconfirmed; first review is Jan 17, 2027.",
+   "status": "open",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "note": ""
   }
  ]
