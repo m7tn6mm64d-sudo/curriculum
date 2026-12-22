@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "quiet": false,
-  "new": 1,
-  "updates": 0,
+  "new": 0,
+  "updates": 1,
   "items": 1
  },
- "checked_at": "2026-12-22T04:22:28Z",
+ "checked_at": "2026-12-22T13:46:26Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -153,7 +153,7 @@
    "gap": "Asks for 5+ years of clinical practice; you'd be borderline. About 20% travel. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-22",
    "note": "Chrome check 2026-11-24: Open on WK Workday (R0059713); page shows \"Posted 5 days ago\" (reposted ~Nov 19), no end date. Verified on Wolters Kluwer Workday (R0059713) 2026-11-15: open, Apply live, posted 30+ days ago, no end date shown. Remote/hybrid; Torrance office qualifies for hybrid.",
    "seeded": true
   },
@@ -503,7 +503,7 @@
    "gap": "Project by project, with no guaranteed hours.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-12-22",
    "note": "Pool listing posted about a month ago.",
    "seeded": true
   },
@@ -969,10 +969,11 @@
    "posted": "2026-10-08",
    "fit": "Evaluating health AI models for a leading AI lab; EM is a listed background and fits your eval and rubric work as side income.",
    "gap": "6-week project at 20+ hrs/week; prefers 3+ years post-residency.",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-11-24",
-   "note": "Chrome check 2026-11-15: Open on Mercor ($150/hr shown)."
+   "last_seen": "2026-12-22",
+   "note": "Mercor page says 'General Physician is no longer accepting applications' (listing archived); checked 2026-12-22",
+   "status_date": "2026-12-22"
   },
   {
    "id": "optum-unitedhealth-group-senior-clinical-product-lead-optum-health-ai-product-of",
@@ -1074,7 +1075,7 @@
    "gap": "relocation; first review date (Oct 1) has passed",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027 (review date was Oct 1, 2026)."
   },
   {
@@ -1091,7 +1092,7 @@
    "gap": "prefers 3+ years experience or fellowship/advanced degree; relocation",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-22",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Mar 21, 2028."
   },
   {
@@ -1125,7 +1126,7 @@
    "gap": "Research-focused (grant funding and publications expected); non-EM onsite role outside the three counties.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "note": "Chrome check 2026-11-24: Open. Nov 20 review passed; final date Aug 20, 2027. Chrome check 2026-11-15: Open. Next review date Nov 20, 2026; final date Aug 20, 2027. Research-focused (AI/LLMs in real-world care, value, diagnostic excellence). Needs CV, research and teaching statements, 3–5 references."
   },
   {
@@ -1142,7 +1143,7 @@
    "gap": "Relocation; variable shifts incl. nights and weekends.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "note": ""
   },
   {
@@ -1159,7 +1160,7 @@
    "gap": "Relocation to Fresno; employer is the faculty medical group, so PSLF status unconfirmed.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "note": "Chrome check 2026-11-24: Open. Next review Nov 30, 2026; final Dec 30, 2026. Chrome check 2026-11-15: Open. Review date Nov 15, 2026; final date Dec 30, 2026.",
    "status_date": "2026-11-06"
   },
@@ -1177,7 +1178,7 @@
    "gap": "Research series expects funding and publications; relocation.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Jun 30, 2027. Chrome check 2026-11-15: Open. Next review date Dec 1, 2026; final date Jun 30, 2027."
   },
   {
@@ -1623,7 +1624,7 @@
    "gap": "Wants ultrasound fellowship training, which he lacks; final date Aug 5, 2027",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-22",
    "note": ""
   },
   {
@@ -1983,7 +1984,7 @@
    "gap": "Relocation to Fresno; pay comes through the faculty medical group, so PSLF status is unconfirmed; first review is Jan 17, 2027.",
    "status": "open",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "note": ""
   }
  ]
