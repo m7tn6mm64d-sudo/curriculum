@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "quiet": false,
-  "new": 2,
-  "updates": 0,
-  "items": 2
+  "new": 3,
+  "updates": 1,
+  "items": 4
  },
- "checked_at": "2026-12-24T03:44:05Z",
+ "checked_at": "2026-12-24T13:47:06Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -935,10 +935,11 @@
    "posted": "2026-10-19",
    "fit": "Player-coach physician leader at an AI-native virtual medical group, working with product and AI teams on clinical workflows; EM boards are accepted. Immediate fill, not a July 2027 start.",
    "gap": "wants longitudinal primary-care experience, physician-management experience and 10+ state licenses; ~30% async primary care; ends PSLF",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-20",
-   "note": ""
+   "last_seen": "2026-12-24",
+   "note": "2026-12-24: posting 404 on two fetches; no longer listed on Counsel's Ashby board (new Clinical AI Lead role posted instead)",
+   "status_date": "2026-12-24"
   },
   {
    "id": "doctronic-medical-director",
@@ -1573,7 +1574,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-24",
    "note": ""
   },
   {
@@ -1658,7 +1659,7 @@
    "gap": "Outside the three counties; Assistant-rank base is below $350K before incentives",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-24",
    "note": ""
   },
   {
@@ -2019,6 +2020,57 @@
    "status": "open",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
+   "note": ""
+  },
+  {
+   "id": "stanford-university-school-of-medicine-dept-of-emergency-medicine-emergency-medi",
+   "title": "Emergency Medicine Physician, Stanford Community Hospital Partnership (Clinician Educator line)",
+   "employer": "Stanford University School of Medicine, Dept. of Emergency Medicine",
+   "location": "Bay Area community hospital partner (Stanford), CA",
+   "employer_type": "nonprofit",
+   "tier": "pursue",
+   "comp": "$360,000 base; $480,000 guaranteed total first year (incl. $120K incentive); housing assistance",
+   "url": "https://facultypositions.stanford.edu/jobs/emergency-medicine-physician-stanford-community-hospital-partnership-stanford-university-california-united-states",
+   "posted": "2026-11-18",
+   "fit": "Salaried full-time Stanford Clinician Educator EM line, FTE negotiable: Stanford has a strong informatics and clinical AI program, and the role helps build a new community ED program whose clinical model is still evolving. Open until Jul 30, 2027, so a July 2027 start fits; means relocating to the Bay Area.",
+   "gap": "Primarily clinical as posted; informatics/AI time must be negotiated; relocation",
+   "status": "open",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "counsel-health-clinical-ai-lead",
+   "title": "Clinical AI Lead",
+   "employer": "Counsel Health",
+   "location": "Remote (US)",
+   "employer_type": "for-profit",
+   "tier": "stretch",
+   "comp": "$250K plus bonus",
+   "url": "https://jobs.ashbyhq.com/counsel/9ed6c2a7-fbd1-40d0-acfa-59e01d6c5bb4",
+   "posted": "2026-12-23",
+   "fit": "About 30% of the job is clinical AI quality: rubric-based review of real AI patient conversations for safety, reasoning and faithfulness, then defining and measuring what good looks like. That is his LLM evaluation and hallucination-audit work.",
+   "gap": "For-profit (ends PSLF); about 70% async virtual primary-care-style practice; pay below his target",
+   "status": "open",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "note": ""
+  },
+  {
+   "id": "prolific-clinical-informatics-physician-ai-research-participants-remote",
+   "title": "Clinical Informatics Physician - AI Research Participants (Remote)",
+   "employer": "Prolific",
+   "location": "Remote (US)",
+   "employer_type": "contract",
+   "tier": "side",
+   "comp": "$130/hr screening; tasks from $216/hr",
+   "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5028502101",
+   "posted": "2026-11-05",
+   "fit": "Task-based paid AI research work that asks specifically for physicians with clinical informatics or health IT experience, a high-rate fit for side work alongside fellowship.",
+   "gap": "No guaranteed hours or task volume",
+   "status": "open",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
    "note": ""
   }
  ]
