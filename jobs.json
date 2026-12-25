@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "quiet": false,
-  "new": 3,
-  "updates": 1,
-  "items": 4
+  "new": 0,
+  "updates": 2,
+  "items": 2
  },
- "checked_at": "2026-12-25T03:26:35Z",
+ "checked_at": "2026-12-25T13:46:56Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-25",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -246,7 +246,7 @@
    "gap": "The work is mostly interoperability and data modeling, less evaluation. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-25",
    "note": "Updated Jan 29, 2026. Apply live. Checked today.",
    "seeded": true
   },
@@ -264,7 +264,7 @@
    "gap": "Requires leading an independent research program. No ED clinical role is stated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "note": "Posted Feb 20, 2026. Apply live.",
    "seeded": true
   },
@@ -392,7 +392,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-25",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -428,7 +428,7 @@
    "gap": "Pay isn't posted. Board certification required.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-25",
    "note": "Updated Oct 6, 2026. Apply live, reviewed on a rolling basis. Checked today.",
    "seeded": true
   },
@@ -903,7 +903,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -955,7 +955,7 @@
    "gap": "Asks for 5+ years post-residency and experience supervising virtual care at scale; for-profit; likely filled before July 2027.",
    "status": "open",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
@@ -1040,10 +1040,11 @@
    "posted": "2026-08-13",
    "fit": "Per-diem shifts at a public academic safety-net system; supervises APPs. No FTE to negotiate, so useful only as extra shifts.",
    "gap": "Per diem (FTE 0.01); Bay Area.",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-01",
-   "note": "Chrome check 2026-11-15: Open, posted Aug 13, 2026."
+   "last_seen": "2026-12-25",
+   "note": "Checked 2026-12-25: Alameda Health System page says 'This job posting is no longer active.'",
+   "status_date": "2026-12-25"
   },
   {
    "id": "ladhs-harbor-em-core-faculty",
@@ -1076,7 +1077,7 @@
    "gap": "relocation; first review date (Oct 1) has passed",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027 (review date was Oct 1, 2026)."
   },
   {
@@ -1093,7 +1094,7 @@
    "gap": "prefers 3+ years experience or fellowship/advanced degree; relocation",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Mar 21, 2028."
   },
   {
@@ -1127,7 +1128,7 @@
    "gap": "Research-focused (grant funding and publications expected); non-EM onsite role outside the three counties.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-24: Open. Nov 20 review passed; final date Aug 20, 2027. Chrome check 2026-11-15: Open. Next review date Nov 20, 2026; final date Aug 20, 2027. Research-focused (AI/LLMs in real-world care, value, diagnostic excellence). Needs CV, research and teaching statements, 3–5 references."
   },
   {
@@ -1144,7 +1145,7 @@
    "gap": "Relocation; variable shifts incl. nights and weekends.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
@@ -1161,7 +1162,7 @@
    "gap": "Relocation to Fresno; employer is the faculty medical group, so PSLF status unconfirmed.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-24: Open. Next review Nov 30, 2026; final Dec 30, 2026. Chrome check 2026-11-15: Open. Review date Nov 15, 2026; final date Dec 30, 2026.",
    "status_date": "2026-11-06"
   },
@@ -1179,7 +1180,7 @@
    "gap": "Research series expects funding and publications; relocation.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Jun 30, 2027. Chrome check 2026-11-15: Open. Next review date Dec 1, 2026; final date Jun 30, 2027."
   },
   {
@@ -1230,7 +1231,7 @@
    "gap": "Generic exam, not a specific EM vacancy.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: Open continuous on governmentjobs.com: Chief Physician I $240,684–$748,248 (job 2914957), Chief Physician II $247,320–$768,792 (2915002). Physician Specialist (2914495), Senior Physician (2914624) and Relief Physician (2914571) lists also open. These are the lists Harbor hires from."
   },
   {
@@ -1401,7 +1402,7 @@
    "gap": "pay not listed; short-term project",
    "status": "open",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1454,7 +1455,7 @@
    "gap": "wants prior team leadership in telehealth and virtual-care experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: Open on Ashby."
   },
   {
@@ -1506,7 +1507,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1625,7 +1626,7 @@
    "gap": "Wants ultrasound fellowship training, which he lacks; final date Aug 5, 2027",
    "status": "open",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
@@ -1676,7 +1677,7 @@
    "gap": "Requires 8+ years of physician leadership in clinical AI/informatics and 5 years as a CMIO-level executive; far above the bar for a 2027 graduate. Useful as a contact once filled.",
    "status": "open",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-25",
    "note": "Chrome check 2026-11-15: Open on UCSF careers site."
   },
   {
@@ -1746,7 +1747,7 @@
    "gap": "Requires 10+ years of tech leadership and 5+ years as a healthcare CIO; mostly infrastructure, so weak overlap",
    "status": "open",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
@@ -1832,7 +1833,7 @@
    "gap": "For-profit ends PSLF; early-stage chronic-disease focus; immediate fill",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
@@ -1849,7 +1850,7 @@
    "gap": "For-profit ends PSLF; prefers chronic-disease or primary-care background; likely an immediate fill, not July 2027.",
    "status": "open",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
@@ -1864,10 +1865,11 @@
    "posted": "2026-10-13 (updated 2026-11-25)",
    "fit": "Owns clinical AI safety testing, grading rubrics, release sign-off and error investigations, which matches his LLM evaluation and validation work; the clinical informatics board is a listed plus. Separate listing from the closed Avo AI Safety & Clinical Solutions role.",
    "gap": "for-profit (ends PSLF); base pay well below physician level; asks for 3–7 years of clinical practice; likely an immediate fill.",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-18",
-   "note": ""
+   "last_seen": "2026-12-25",
+   "note": "Checked 2026-12-25: posting redirects to Avo's Greenhouse board, which says there are no current openings (board API lists 0 jobs).",
+   "status_date": "2026-12-25"
   },
   {
    "id": "opentrain-ai-for-an-unnamed-client-medical-doctor-expert-llm-evaluator-usa",
@@ -1985,7 +1987,7 @@
    "gap": "Relocation to Fresno; pay comes through the faculty medical group, so PSLF status is unconfirmed; first review is Jan 17, 2027.",
    "status": "open",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
@@ -2053,7 +2055,7 @@
    "gap": "For-profit (ends PSLF); about 70% async virtual primary-care-style practice; pay below his target",
    "status": "open",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "note": ""
   },
   {
