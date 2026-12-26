@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "quiet": false,
   "new": 0,
   "updates": 2,
   "items": 2
  },
- "checked_at": "2026-12-26T03:25:22Z",
+ "checked_at": "2026-12-26T13:46:18Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-26",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -169,11 +169,12 @@
    "posted": "",
    "fit": "Designing clinical AI evals and rubrics plus hallucination and medication-safety checks, with end-to-end ownership across teams. Nearly an exact match for your validation work.",
    "gap": "For-profit. The posting leans toward functional or preventive medicine expertise.",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
-   "note": "Reposted about Oct 17, 2026 after being taken down Oct 8. Over 100 people have clicked apply. Checked on LinkedIn today.",
-   "seeded": true
+   "last_seen": "2026-12-26",
+   "note": "Checked 2026-12-26: LinkedIn posting 404 on two fetches and the role is no longer on Function Health's Ashby board.",
+   "seeded": true,
+   "status_date": "2026-12-26"
   },
   {
    "id": "oracle-pie",
@@ -1314,10 +1315,11 @@
    "posted": "",
    "fit": "Remote physician role on an analytics and value-based-payment platform (patient-journey insights). Fits the ROI and measurement side of your work.",
    "gap": "For-profit; pay not listed.",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-04",
-   "note": "Chrome check 2026-11-15: Aggregator (Powderkeg) still shows Apply; not confirmed on employer site."
+   "last_seen": "2026-12-26",
+   "note": "Checked 2026-12-26: Powderkeg listing 404 on two fetches and the role is not on Clarify Health's Lever board.",
+   "status_date": "2026-12-26"
   },
   {
    "id": "oscar-md-sci-affairs",
