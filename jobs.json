@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-26",
-  "quiet": false,
+  "date": "2026-12-27",
+  "quiet": true,
   "new": 0,
-  "updates": 2,
-  "items": 2
+  "updates": 0,
+  "items": 0
  },
- "checked_at": "2026-12-27T02:54:18Z",
+ "checked_at": "2026-12-27T13:45:54Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -153,7 +153,7 @@
    "gap": "Asks for 5+ years of clinical practice; you'd be borderline. About 20% travel. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-27",
    "note": "Chrome check 2026-11-24: Open on WK Workday (R0059713); page shows \"Posted 5 days ago\" (reposted ~Nov 19), no end date. Verified on Wolters Kluwer Workday (R0059713) 2026-11-15: open, Apply live, posted 30+ days ago, no end date shown. Remote/hybrid; Torrance office qualifies for hybrid.",
    "seeded": true
   },
@@ -1026,7 +1026,7 @@
    "gap": "Bay Area relocation; hourly rate below SoCal academic pay; ad is clinical only.",
    "status": "open",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-27",
    "note": "Chrome check 2026-11-15: 0.8 FTE req open, posted Oct 12, 2026."
   },
   {
@@ -1715,7 +1715,7 @@
    "gap": "Pay and posting date not listed; up to 30 hrs/week, 1-month initial term.",
    "status": "open",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-27",
    "note": ""
   },
   {
