@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "quiet": true,
   "new": 0,
   "updates": 0,
   "items": 0
  },
- "checked_at": "2026-12-29T01:08:25Z",
+ "checked_at": "2026-12-29T13:47:06Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -393,7 +393,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -904,7 +904,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -1078,7 +1078,7 @@
    "gap": "relocation; first review date (Oct 1) has passed",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027 (review date was Oct 1, 2026)."
   },
   {
@@ -1095,7 +1095,7 @@
    "gap": "prefers 3+ years experience or fellowship/advanced degree; relocation",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Mar 21, 2028."
   },
   {
@@ -1146,7 +1146,7 @@
    "gap": "Relocation; variable shifts incl. nights and weekends.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": ""
   },
   {
@@ -1181,7 +1181,7 @@
    "gap": "Research series expects funding and publications; relocation.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Jun 30, 2027. Chrome check 2026-11-15: Open. Next review date Dec 1, 2026; final date Jun 30, 2027."
   },
   {
@@ -1509,7 +1509,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1577,7 +1577,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-29",
    "note": ""
   },
   {
@@ -2006,7 +2006,7 @@
    "gap": "No informatics or CMIO time named; the faculty expect a high level of residency involvement",
    "status": "open",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-29",
    "note": ""
   },
   {
@@ -2023,7 +2023,7 @@
    "gap": "Purely clinical ad with no admin or informatics time; likely an immediate fill, not July 2027",
    "status": "open",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-29",
    "note": ""
   },
   {
