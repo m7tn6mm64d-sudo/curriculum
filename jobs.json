@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-30",
-  "quiet": false,
+  "date": "2026-12-31",
+  "quiet": true,
   "new": 0,
-  "updates": 3,
-  "items": 3
+  "updates": 0,
+  "items": 0
  },
- "checked_at": "2026-12-31T03:55:08Z",
+ "checked_at": "2026-12-31T13:45:55Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-31",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -1027,7 +1027,7 @@
    "gap": "Bay Area relocation; hourly rate below SoCal academic pay; ad is clinical only.",
    "status": "open",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-31",
    "note": "Chrome check 2026-11-15: 0.8 FTE req open, posted Oct 12, 2026."
   },
   {
@@ -1113,7 +1113,7 @@
    "gap": "likely expects prior ED leadership; probably an immediate fill",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "note": "Chrome check 2026-11-24: Open; posting runs Sep 23, 2026 to Sep 22, 2027. Chrome check 2026-11-15: Open on Stanford faculty site. Clin Asst Prof $328–364K, Assoc $375–393K, Prof $405–420K."
   },
   {
@@ -1494,7 +1494,7 @@
    "gap": "UML line expects scholarship; precision-EM research focus favored",
    "status": "open",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "note": ""
   },
   {
@@ -2008,7 +2008,7 @@
    "gap": "No informatics or CMIO time named; the faculty expect a high level of residency involvement",
    "status": "open",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "note": ""
   },
   {
@@ -2025,7 +2025,7 @@
    "gap": "Purely clinical ad with no admin or informatics time; likely an immediate fill, not July 2027",
    "status": "open",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "note": ""
   },
   {
