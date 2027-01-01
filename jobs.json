@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2026-12-31",
-  "quiet": true,
+  "date": "2027-01-01",
+  "quiet": false,
   "new": 0,
-  "updates": 0,
-  "items": 0
+  "updates": 1,
+  "items": 1
  },
- "checked_at": "2027-01-01T04:05:46Z",
+ "checked_at": "2027-01-01T13:47:23Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -23,7 +23,7 @@
    "gap": "The ad lists no informatics duties. The AI medical director share has to be funded by the health system and negotiated separately. UC's compensation plan limits outside clinical work (UCSD's EM ad says moonlighting is barred), so check what UCI would allow for your S-corp shifts.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027. $315,964–$406,183.",
    "seeded": true
   },
@@ -60,7 +60,7 @@
    "gap": "A C-suite title for a new graduate, being filled now. Reports to the Chief Technology Product Officer.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "note": "Chrome check 2026-11-15: Open with Apply button; $145.00–$210.99/hr; no date shown.",
    "seeded": true
   },
@@ -153,7 +153,7 @@
    "gap": "Asks for 5+ years of clinical practice; you'd be borderline. About 20% travel. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
    "note": "Chrome check 2026-11-24: Open on WK Workday (R0059713); page shows \"Posted 5 days ago\" (reposted ~Nov 19), no end date. Verified on Wolters Kluwer Workday (R0059713) 2026-11-15: open, Apply live, posted 30+ days ago, no end date shown. Remote/hybrid; Torrance office qualifies for hybrid.",
    "seeded": true
   },
@@ -265,7 +265,7 @@
    "gap": "Requires leading an independent research program. No ED clinical role is stated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "note": "Posted Feb 20, 2026. Apply live.",
    "seeded": true
   },
@@ -393,7 +393,7 @@
    "gap": "Part-time; ad is clinical and teaching only, so any carve-out must be negotiated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "note": "Posted Jun 17, 2026. Apply live as of today.",
    "seeded": true
   },
@@ -904,7 +904,7 @@
    "gap": "60%+ clinical at a community clinic, likely needs primary-care boards",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "note": "Chrome check 2026-11-15: UCLA Health posting #31708 requires board certification in FM, IM or Med-Peds plus primary care leadership, so an EM physician is not eligible."
   },
   {
@@ -1147,7 +1147,7 @@
    "gap": "Relocation; variable shifts incl. nights and weekends.",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "note": ""
   },
   {
@@ -1162,11 +1162,11 @@
    "posted": "",
    "fit": "Salaried line, FTE negotiable: full-time academic EM faculty at a high-volume Level 1 ED with an EM residency, with a UCSF appointment. Listed on UCSF Recruit 2026-10-27.",
    "gap": "Relocation to Fresno; employer is the faculty medical group, so PSLF status unconfirmed.",
-   "status": "open",
+   "status": "closed",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-30",
-   "note": "Chrome check 2026-11-24: Open. Next review Nov 30, 2026; final Dec 30, 2026. Chrome check 2026-11-15: Open. Review date Nov 15, 2026; final date Dec 30, 2026.",
-   "status_date": "2026-11-06"
+   "last_seen": "2027-01-01",
+   "note": "Checked 2027-01-01: aprecruit.ucsf.edu/JPF05605 returns 410 Gone on two fetches and is no longer in UCSF's open list; successor JPF06353 is tracked.",
+   "status_date": "2027-01-01"
   },
   {
    "id": "ucd-em-jpf07835",
@@ -1511,7 +1511,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1579,7 +1579,7 @@
    "gap": "requires a master's in statistics, epidemiology or health services research plus 3+ years of health-plan/QI and team-lead experience; for-profit ends PSLF",
    "status": "open",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "note": ""
   },
   {
@@ -1991,7 +1991,7 @@
    "gap": "Relocation to Fresno; pay comes through the faculty medical group, so PSLF status is unconfirmed; first review is Jan 17, 2027.",
    "status": "open",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "note": ""
   },
   {
