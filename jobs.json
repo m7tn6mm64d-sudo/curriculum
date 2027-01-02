@@ -1,13 +1,13 @@
 {
  "about": "Daily job watch for the curriculum site. Written by the pulse-pull Action from signed relay payloads; seeded 2026-10-21 from the manual search.",
  "last_run": {
-  "date": "2027-01-01",
-  "quiet": false,
+  "date": "2027-01-02",
+  "quiet": true,
   "new": 0,
-  "updates": 1,
-  "items": 1
+  "updates": 0,
+  "items": 0
  },
- "checked_at": "2027-01-02T03:43:38Z",
+ "checked_at": "2027-01-02T13:46:35Z",
  "jobs": [
   {
    "id": "uci-jpf10379",
@@ -135,7 +135,7 @@
    "gap": "For-profit. Wants a data-science and database background, and prefers urgent care, primary care or IM.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "note": "Published Jan 14, 2026 and still listed. Checked today.",
    "seeded": true
   },
@@ -247,7 +247,7 @@
    "gap": "The work is mostly interoperability and data modeling, less evaluation. For-profit.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "note": "Updated Jan 29, 2026. Apply live. Checked today.",
    "seeded": true
   },
@@ -265,7 +265,7 @@
    "gap": "Requires leading an independent research program. No ED clinical role is stated.",
    "status": "open",
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "note": "Posted Feb 20, 2026. Apply live.",
    "seeded": true
   },
@@ -1079,7 +1079,7 @@
    "gap": "relocation; first review date (Oct 1) has passed",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-02",
    "note": "Chrome check 2026-11-15: Open. Final date Jun 30, 2027 (review date was Oct 1, 2026)."
   },
   {
@@ -1096,7 +1096,7 @@
    "gap": "prefers 3+ years experience or fellowship/advanced degree; relocation",
    "status": "open",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-02",
    "note": "Chrome check 2026-11-24: Open. Next review Dec 1, 2026; final Mar 21, 2028."
   },
   {
@@ -1511,7 +1511,7 @@
    "gap": "Wants a track record running an automation portfolio and measuring ROI. Pay tops out near $307K and offers are expected at or below midpoint, well under $350K, so pay is a gap to negotiate.",
    "status": "open",
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "note": "Chrome check 2026-11-15: Open on UCLA Health careers (Job #32680), $132,300–$307,100."
   },
   {
@@ -1837,7 +1837,7 @@
    "gap": "For-profit ends PSLF; early-stage chronic-disease focus; immediate fill",
    "status": "open",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "note": ""
   },
   {
@@ -1854,7 +1854,7 @@
    "gap": "For-profit ends PSLF; prefers chronic-disease or primary-care background; likely an immediate fill, not July 2027.",
    "status": "open",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "note": ""
   },
   {
@@ -2059,7 +2059,7 @@
    "gap": "For-profit (ends PSLF); about 70% async virtual primary-care-style practice; pay below his target",
    "status": "open",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "note": ""
   },
   {
